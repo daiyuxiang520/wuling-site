@@ -1,8 +1,10 @@
 {
-  "versionCode": 335,
-  "versionName": "4.74.54",
-  "updateLog": "预约充电修好了：现在能正常设置，可以选日期和开始时刻，设置后能直接看到当前预约（之前一直提示操作失败）。有预约时首页的「预约」按钮会变成蓝色并显示「已预约」。\n\n时间选择器改成上下滑动的滚轮，一次就能选完。\n\n另外修了两处：极简黑白主题下部分按钮和标签文字看不清；打开 App 时更新日志弹窗一闪而过。",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v335/wuling-assistant-v335.apk",
+  "versionCode": 340,
+  "versionName": "4.74.59",
+  "updateLog": "修复部分车型进入 App 后看不到车辆信息、刷新提示 java.lang.NumberFormatException 的问题。\n\n能耗页「月」视图新增「充电」卡片：充电次数、充电量、充电时长，所有车型都能看到。部分车型（如宝骏享境插混）此前能耗页整页「周期内无记录」，现在会显示官方月报的月度汇总。",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v340/wuling-assistant-v340.apk",
   "forceUpdate": false,
-  "md5": "3df1a1f2623313f0281c66b54d92c880"
+  "md5": "3f4b37ab7268fdb4cd327de3cd528ff5",
+  "sha256": "4396de9185ac3b6d072b3137431258f5aff04a85fd2137a5c9fdeb9d884ca302",
+  "sizeBytes": 7480167
 }
