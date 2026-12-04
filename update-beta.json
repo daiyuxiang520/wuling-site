@@ -1,10 +1,10 @@
 {
-  "versionCode": 340,
-  "versionName": "4.74.59",
-  "updateLog": "修复部分车型进入 App 后看不到车辆信息、刷新提示 java.lang.NumberFormatException 的问题。\n\n能耗页「月」视图新增「充电」卡片：充电次数、充电量、充电时长，所有车型都能看到。部分车型（如宝骏享境插混）此前能耗页整页「周期内无记录」，现在会显示官方月报的月度汇总。",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v340/wuling-assistant-v340.apk",
+  "versionCode": 342,
+  "versionName": "4.74.61",
+  "updateLog": "「关于我们」新增问题反馈 QQ 群入口（群号 191188010），装不上、提交失败可以直接在群里问。\n\n能耗页的日 / 年视图在数据中心没有该车型数据时，也会显示官方月报的月度汇总（里程、电耗、充电），不再只提示「今天的数据明天生成」。",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v342/wuling-assistant-v342-beta.apk",
   "forceUpdate": false,
-  "md5": "3f4b37ab7268fdb4cd327de3cd528ff5",
-  "sha256": "4396de9185ac3b6d072b3137431258f5aff04a85fd2137a5c9fdeb9d884ca302",
+  "md5": "1faf0073f1cd1ffd6a104654ae3cedd7",
+  "sha256": "11017ee7fd48bfeccf0c0435d286eb40fc24f80d0dc035059dd2ce58eb7b06ea",
   "sizeBytes": 7480167
 }
