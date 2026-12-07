@@ -1,0 +1,206 @@
+{
+  "generatedAt": "2026-12-07T15:52:00+08:00",
+  "source": "gitee-release",
+  "releases": [
+    {
+      "vc": 345,
+      "vn": "4.74.64",
+      "tag": "v345",
+      "date": "2026-12-07",
+      "stable": false,
+      "desc": "首页卡片间距更紧凑，可在「我的 → 外观与布局 → 布局 → 间距密度」里调整松紧。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v345/wuling-assistant-v345-beta.apk",
+      "file": "wuling-assistant-v345-beta.apk"
+    },
+    {
+      "vc": 342,
+      "vn": "4.74.61",
+      "tag": "v342",
+      "date": "2026-12-04",
+      "stable": false,
+      "desc": "「关于我们」新增问题反馈 QQ 群入口（群号 191188010），装不上、提交失败可以直接在群里问。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v342/wuling-assistant-v342-beta.apk",
+      "file": "wuling-assistant-v342-beta.apk"
+    },
+    {
+      "vc": 340,
+      "vn": "4.74.59",
+      "tag": "v340",
+      "date": "2026-12-01",
+      "stable": true,
+      "desc": "能耗页「月」视图新增「充电」卡片：充电次数、充电量、充电时长，所有车型可见。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v340/wuling-assistant-v340.apk",
+      "file": "wuling-assistant-v340.apk"
+    },
+    {
+      "vc": 336,
+      "vn": "4.74.55",
+      "tag": "v336",
+      "date": "2026-11-26",
+      "stable": false,
+      "desc": "修复部分车型进 App 后看不到车辆信息的问题（提示 NumberFormatException: empty String）。服务端某个数值字段为空时，不再影响整份车况数据。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v336/wuling-assistant-v336-beta.apk",
+      "file": "wuling-assistant-v336-beta.apk"
+    },
+    {
+      "vc": 335,
+      "vn": "4.74.54",
+      "tag": "v335",
+      "date": "2026-11-23",
+      "stable": true,
+      "desc": "有预约时，首页快捷控制的「预约」按钮会变成蓝色并显示「已预约」，一眼能看出当前有没有设置过。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v335/wuling-assistant-v335.apk",
+      "file": "wuling-assistant-v335.apk"
+    },
+    {
+      "vc": 334,
+      "vn": "4.74.53",
+      "tag": "v334",
+      "date": "2026-11-23",
+      "stable": false,
+      "desc": "预约充电现在能正常设置了：可以选日期和开始时刻，设置后能直接看到当前预约（之前一直提示操作失败）。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v334/wuling-assistant-v334-beta.apk",
+      "file": "wuling-assistant-v334-beta.apk"
+    },
+    {
+      "vc": 326,
+      "vn": "4.74.45",
+      "tag": "v326",
+      "date": "2026-11-21",
+      "stable": false,
+      "desc": "修复极简黑白主题下部分按钮和标签文字看不清的问题：位置页的「立即配置」、距离标签、首页提醒条上的按钮，以及设置里的开关。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v326/wuling-assistant-v326-beta.apk",
+      "file": "wuling-assistant-v326-beta.apk"
+    },
+    {
+      "vc": 324,
+      "vn": "4.74.43",
+      "tag": "v324",
+      "date": "2026-11-17",
+      "stable": true,
+      "desc": "修复部分车型（如宝骏云海）充电时功率一直显示 0.0kW 的问题。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v324/wuling-assistant-v324.apk",
+      "file": "wuling-assistant-v324.apk"
+    },
+    {
+      "vc": 323,
+      "vn": "4.74.42",
+      "tag": "v323",
+      "date": "2026-11-17",
+      "stable": false,
+      "desc": "「意见反馈」支持查看处理进度与开发者回复，有新回复时会标出未读提醒。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v323/wuling-assistant-v323-beta.apk",
+      "file": "wuling-assistant-v323-beta.apk"
+    },
+    {
+      "vc": 316,
+      "vn": "4.74.35",
+      "tag": "v316",
+      "date": "2026-11-13",
+      "stable": false,
+      "desc": "「车辆状态」桌面小组件新增预估续航与百公里电耗，显示在总续航右侧；电量条改为绿色、油量条改为黄色。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v316/wuling-assistant-v316-beta.apk",
+      "file": "wuling-assistant-v316-beta.apk"
+    },
+    {
+      "vc": 310,
+      "vn": "4.74.29",
+      "tag": "v310",
+      "date": "2026-11-11",
+      "stable": true,
+      "desc": "「我的」页新增「Ling 值签到」，打开 App 自动完成当日签到，显示连续签到天数与今日金币。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v310/wuling-assistant-v310.apk",
+      "file": "wuling-assistant-v310.apk"
+    },
+    {
+      "vc": 308,
+      "vn": "4.74.27",
+      "tag": "v308",
+      "date": "2026-11-07",
+      "stable": false,
+      "desc": "桌面新增 1×1 空调方块：显示你上次设定的温度，点一下就能开启空调；空调已经开着时点它，会直接打开 App 的空调面板。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v308/wuling-assistant-v308-beta.apk",
+      "file": "wuling-assistant-v308-beta.apk"
+    },
+    {
+      "vc": 304,
+      "vn": "4.74.23",
+      "tag": "v304",
+      "date": "2026-11-06",
+      "stable": false,
+      "desc": "修复「检查更新」和「公告」偶尔变慢的问题：移除了一个已失效的服务器，现在直接走 Gitee，不再先等一次失败请求。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v304/wuling-assistant-v304-beta.apk",
+      "file": "wuling-assistant-v304-beta.apk"
+    },
+    {
+      "vc": 303,
+      "vn": "4.74.22",
+      "tag": "v303",
+      "date": "2026-11-06",
+      "stable": false,
+      "desc": "续航预估的样本天数现在可以任意调了（7~30 天）。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v303/wuling-assistant-v303-beta.apk",
+      "file": "wuling-assistant-v303-beta.apk"
+    },
+    {
+      "vc": 291,
+      "vn": "4.74.10",
+      "tag": "v291",
+      "date": "2026-11-02",
+      "stable": true,
+      "desc": "桌面新增 1×1 车控方块：锁车、解锁、启动各一个，放桌面上点一下就行（解锁和启动会先弹确认框）。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v291/wuling-assistant-v291.apk",
+      "file": "wuling-assistant-v291.apk"
+    },
+    {
+      "vc": 278,
+      "vn": "4.73.9",
+      "tag": "v278",
+      "date": "2026-11-01",
+      "stable": true,
+      "desc": "「我的」页的图标现在全部跟着主题色走了。之前只有「API Token」和「外观与布局」两个会随皮肤变色， 其余一直是灰色 —— 换皮肤时看着像没生效。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v278/wuling-assistant-v278.apk",
+      "file": "wuling-assistant-v278.apk"
+    },
+    {
+      "vc": 277,
+      "vn": "4.73.8",
+      "tag": "v277",
+      "date": "2026-10-31",
+      "stable": true,
+      "desc": "首页和详情页显示什么，现在都能自己选：区块可以拖动排序、单独开关，展开某个区块还能逐行关掉卡里不想要的内容。 入口统一在「我的 → 外观与布局 → 布局」。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v277/wuling-assistant-v277.apk",
+      "file": "wuling-assistant-v277.apk"
+    },
+    {
+      "vc": 269,
+      "vn": "4.73.0",
+      "tag": "v269",
+      "date": "2026-10-29",
+      "stable": true,
+      "desc": "能耗页顶部新增「续航预估」—— 按你最近 7 天的实际电耗估算还能跑多远；纯电车会和车机表显续航并排对比，混动车给的是电续航（另附车显油续航）。 首页车辆卡的「综合续航」下面也加了同一句话（如…",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v269/wuling-assistant-v269.apk",
+      "file": "wuling-assistant-v269.apk"
+    },
+    {
+      "vc": 268,
+      "vn": "4.72.0",
+      "tag": "v268",
+      "date": "2026-10-29",
+      "stable": false,
+      "desc": "「创意工坊」更名为「外观与布局」，并把原来的「皮肤 / 布局 / 显示」三段合并成「外观 / 布局」两段 —— 外观段按「主题 → 皮肤 → 进阶设置」分组排列，你现在改主题风格时能直接看到是…",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v268/wuling-assistant-v268-beta.apk",
+      "file": "wuling-assistant-v268-beta.apk"
+    },
+    {
+      "vc": 256,
+      "vn": "4.67.0",
+      "tag": "v256",
+      "date": "2026-10-24",
+      "stable": true,
+      "desc": "详情页现在可以自定义了：点右上角「编辑」，拖动排序、开关控制显示，也可以一键套用「日常 / 长途 / 充电 / 全部」预设。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v256/wuling-assistant-v256.apk",
+      "file": "wuling-assistant-v256.apk"
+    }
+  ]
+}
