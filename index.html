@@ -172,10 +172,11 @@ button{font:inherit; cursor:pointer}
 .hero::before,.hero::after{content:""; position:absolute; border-radius:50%; filter:blur(90px); pointer-events:none}
 .hero::before{width:620px;height:620px; background:var(--hero-glow-1); top:-260px; right:-160px}
 .hero::after{width:520px;height:520px; background:var(--hero-glow-2); bottom:-300px; left:-180px}
+/* 首屏只有文案一栏（不放任何界面图），单列布局 + 限宽，
+   避免去掉右栏后文字被挤成一条窄柱 */
 .hero-grid{
   position:relative; z-index:1;
-  display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
-  gap:52px; align-items:center;
+  display:block; max-width:760px;
 }
 .eyebrow{
   display:inline-flex; align-items:center; gap:8px; font-size:12.5px; letter-spacing:.06em;
@@ -232,128 +233,6 @@ h1 em{
 }
 .alt-dl a:hover{background:color-mix(in srgb,var(--accent-2) 12%, transparent); text-decoration:none}
 .alt-note{font-size:11.5px}
-
-/* ---------- 手机示意 ---------- */
-.stage{position:relative; display:flex; flex-direction:column; align-items:center; gap:12px}
-.stage-note{margin:0; font-size:11px; color:var(--muted); letter-spacing:.02em}
-/* ---------- 首屏手机示意图（纯 CSS 绘制，不使用实机截图） ---------- */
-.phone{
-  position:relative; width:min(288px,72vw); aspect-ratio:0.478;
-  border-radius:38px; border:1px solid var(--line-strong);
-  background:linear-gradient(160deg,color-mix(in srgb,var(--bg-2) 88%, #fff 12%),var(--bg-2));
-  box-shadow:var(--shadow), 0 0 0 9px color-mix(in srgb,var(--bg-2) 55%, transparent);
-  padding:9px; overflow:hidden;
-}
-/* 屏幕顶部的柔和光晕，模拟玻璃反光 */
-.phone::before{
-  content:""; position:absolute; inset:0; border-radius:38px; pointer-events:none; z-index:2;
-  background:radial-gradient(110% 42% at 50% 0%, rgba(34,211,238,.14), transparent 62%);
-}
-.notch{
-  position:absolute; top:9px; left:50%; transform:translateX(-50%);
-  width:74px; height:16px; border-radius:999px; background:rgba(0,0,0,.55); z-index:3;
-}
-.screen{
-  position:relative; height:100%; border-radius:30px; overflow:hidden;
-  background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 84%, #fff 7%),var(--bg));
-  border:1px solid var(--line);
-  padding:24px 12px 12px; display:flex; flex-direction:column; gap:9px;
-  justify-content:space-between;
-}
-.statusbar{
-  display:flex; align-items:center; justify-content:space-between;
-  font-size:9.5px; color:var(--muted); font-variant-numeric:tabular-nums;
-}
-.statusbar .dots{display:flex; gap:3px}
-.statusbar .dots span{width:3.5px;height:3.5px;border-radius:50%;background:var(--line-strong)}
-
-.car-row{display:flex; align-items:center; gap:8px; padding:1px 2px}
-.car-ic{
-  width:28px; height:28px; flex:0 0 auto; border-radius:9px;
-  display:grid; place-items:center; color:var(--accent);
-  background:color-mix(in srgb,var(--accent) 14%, transparent);
-  border:1px solid color-mix(in srgb,var(--accent) 26%, transparent);
-}
-.car-ic svg{width:17px;height:17px}
-.car-row .name{font-size:12.5px; font-weight:700; color:var(--ink); line-height:1.25; min-width:0; flex:1}
-.car-row .name small{display:block; font-size:9.5px; color:var(--muted); font-weight:400; margin-top:1px}
-.badge-live{
-  display:inline-flex; align-items:center; gap:4px; flex:0 0 auto;
-  font-size:9px; color:var(--ok);
-  border:1px solid color-mix(in srgb,var(--ok) 40%, transparent);
-  padding:2px 7px; border-radius:999px;
-}
-.badge-live i{width:4px;height:4px;border-radius:50%;background:var(--ok)}
-
-/* 电量环 */
-.batt{
-  display:flex; align-items:center; gap:12px;
-  border:1px solid var(--line); border-radius:15px; background:var(--surface);
-  padding:11px 13px;
-}
-.batt-ring{position:relative; width:50px; height:50px; flex:0 0 auto; color:var(--accent)}
-.batt-ring svg{width:100%; height:100%; display:block; transform:rotate(-90deg)}
-.batt-ring b{
-  position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
-  font-size:12.5px; font-weight:750; color:var(--ink); letter-spacing:-.04em;
-  line-height:1;
-}
-.batt-ring b span{font-size:7px; font-weight:600; color:var(--muted); margin-left:1px}
-.batt-info{flex:1; min-width:0}
-.batt-info .k{font-size:9px; color:var(--muted)}
-.batt-info .v{font-size:17px; font-weight:750; color:var(--ink); letter-spacing:-.02em; margin-top:1px}
-.batt-info .v small{font-size:9.5px; font-weight:600; color:var(--muted); margin-left:2px}
-.bar{height:4px; border-radius:999px; background:var(--line); margin-top:7px; overflow:hidden}
-.bar i{display:block; height:100%; width:64%; border-radius:999px; background:linear-gradient(90deg,var(--accent),var(--accent-2))}
-
-.sec-t{font-size:9.5px; color:var(--muted); padding:3px 2px 0; letter-spacing:.04em}
-
-/* 快捷控制四宫格 */
-.tiles{display:grid; grid-template-columns:repeat(4,1fr); gap:6px}
-.tile{
-  aspect-ratio:.86; border-radius:13px; border:1px solid var(--line);
-  background:var(--surface); display:flex; flex-direction:column;
-  align-items:center; justify-content:center; gap:5px;
-  font-size:9px; color:var(--ink-2);
-}
-.tile svg{width:16px;height:16px; color:var(--muted)}
-.tile.on{
-  border-color:color-mix(in srgb,var(--accent) 34%, transparent);
-  background:color-mix(in srgb,var(--accent) 11%, transparent);
-}
-.tile.on svg{color:var(--accent)}
-
-/* 数据行 —— 紧跟在快捷控制下面，不再用 margin-top:auto 顶到底，
-   否则手机框中部会留出一大片空白 */
-.cards2{display:grid; grid-template-columns:1fr 1fr; gap:6px}
-.mini{
-  border:1px solid var(--line); border-radius:13px; background:var(--surface);
-  padding:9px 11px; display:flex; flex-direction:column; gap:2px;
-}
-.mini span{font-size:8.5px; color:var(--muted)}
-.mini b{font-size:12px; font-weight:700; color:var(--ink); letter-spacing:-.01em}
-.mini b i{font-size:8px; font-weight:500; color:var(--muted); font-style:normal; margin-left:1px}
-
-/* 状态行 */
-.status-row{
-  display:flex; align-items:center; gap:7px;
-  border:1px solid var(--line); border-radius:13px; background:var(--surface);
-  padding:9px 11px;
-}
-.status-row .dot{width:6px;height:6px;border-radius:50%;background:var(--ok);flex:0 0 auto}
-.status-row .txt{font-size:9.5px; color:var(--muted); flex:1; min-width:0}
-.status-row .tag{
-  font-size:8.5px; color:var(--accent); flex:0 0 auto;
-  border:1px solid color-mix(in srgb,var(--accent) 32%, transparent);
-  padding:1px 6px; border-radius:999px;
-}
-
-/* 底部导航 */
-.tabbar{
-  margin-top:9px; display:flex; justify-content:space-around;
-  padding-top:9px; border-top:1px solid var(--line); font-size:9px; color:var(--muted);
-}
-.tabbar span.active{color:var(--accent); font-weight:600}
 
 /* ============ 通用区块 ============ */
 section{padding:56px 0}
@@ -517,9 +396,6 @@ footer{border-top:1px solid var(--line); padding:34px 0 120px; color:var(--muted
 
 /* ---------- 响应式 ---------- */
 @media (max-width:960px){
-  .hero-grid{grid-template-columns:1fr; gap:36px}
-  .stage{align-items:center}
-  .phone{width:min(272px,68vw)}
   .features{grid-template-columns:repeat(2,minmax(0,1fr))}
   .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .hash-grid{grid-template-columns:1fr}
@@ -530,7 +406,6 @@ footer{border-top:1px solid var(--line); padding:34px 0 120px; color:var(--muted
   .lede{font-size:15.5px}
   .btn{width:100%}
   .cta-row .btn{flex:1 1 100%}
-  .phone{width:min(248px,64vw)}
   .features,.steps{grid-template-columns:1fr}
   .verify{padding:20px}
   .verify-top .seal{margin-left:0}
@@ -616,57 +491,6 @@ footer{border-top:1px solid var(--line); padding:34px 0 120px; color:var(--muted
         <a id="altDl" href="https://github.com/daiyuxiang520/wuling-site/releases/download/apk/wuling-assistant-v340.apk" rel="nofollow noopener">备用直链 · GitHub</a>
         <span class="alt-note">同一安装包，SHA-256 相同</span>
       </p>
-    </div>
-
-    <div class="stage">
-      <!-- 首屏用 CSS 绘制的界面示意图，不放实机截图：
-           ① 实机截图是平板横屏布局，套进手机外形要么变形要么信息密度太低；
-           ② 截图里的车机数据（续航/电耗/里程）是模拟器演示值，
-              出现在首屏会被当成真实数据；
-           ③ 示意图能按站点主题变量自适应，深浅色都协调。 -->
-      <div class="phone" aria-hidden="true">
-        <div class="notch"></div>
-        <div class="screen">
-          <div class="statusbar"><span>9:41</span><span class="dots"><span></span><span></span><span></span></span></div>
-
-          <div class="car-row">
-            <div class="car-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 15l1.6-4.6h12.8L20 15"/><path d="M4 15v3.4h2.6M20 15v3.4h-2.6"/><path d="M4 15h16"/><circle cx="7.4" cy="16.6" r="1"/><circle cx="16.6" cy="16.6" r="1"/><path d="M6.6 10.4h10.8"/></svg></div>
-            <div class="name">我的星光<small>停放中 · 已锁车</small></div>
-            <span class="badge-live"><i></i>在线</span>
-          </div>
-
-          <div class="batt">
-            <div class="batt-ring"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-dasharray="72.4 113.1"/></svg><b>64<span>%</span></b></div>
-            <div class="batt-info">
-              <div class="k">剩余电量</div>
-              <div class="v">约 412 <small>km</small></div>
-              <div class="bar"><i></i></div>
-            </div>
-          </div>
-
-          <div class="sec-t">快捷控制</div>
-          <div class="tiles">
-            <div class="tile on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="5" y="10" width="14" height="10" rx="2.4"/><path d="M8.4 10V7.2a3.6 3.6 0 017.2 0V10"/></svg><span>解锁</span></div>
-            <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M3 12h18"/></svg><span>空调</span></div>
-            <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.4"/></svg><span>寻车</span></div>
-            <div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 3L5 14h6l-1 7 8-11h-6l1-7z"/></svg><span>充电</span></div>
-          </div>
-
-          <div class="cards2">
-            <div class="mini"><span>今日行程</span><b>32 km</b></div>
-            <div class="mini"><span>平均电耗</span><b>12.8 <i>kWh/100km</i></b></div>
-          </div>
-
-          <div class="status-row">
-            <i class="dot"></i>
-            <span class="txt">车辆连接正常 · 1 分钟前更新</span>
-            <span class="tag">能耗</span>
-          </div>
-
-          <div class="tabbar"><span class="active">首页</span><span>能耗</span><span>位置</span><span>我的</span></div>
-        </div>
-      </div>
-      <p class="stage-note">界面示意图，实际以 App 版本为准</p>
     </div>
   </div>
 </section>
