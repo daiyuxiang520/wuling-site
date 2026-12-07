@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="auto">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<title>隐私说明 · 五菱车控</title>
+<meta name="description" content="五菱车控 App 的隐私说明：账号 Token 仅加密保存在本机，不经开发者服务器；App 直接与车厂官方接口通信；官网仅使用匿名访问统计。">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#05070d" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f7f9fc" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="canonical" href="https://wulingchekong.ccwu.cc/privacy.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="五菱车控">
+<meta property="og:title" content="隐私说明 · 五菱车控">
+<meta property="og:description" content="账号 Token 仅加密保存在本机，不经开发者服务器。">
+<meta property="og:image" content="https://wulingchekong.ccwu.cc/og-image.png">
+<meta property="og:url" content="https://wulingchekong.ccwu.cc/privacy.html">
+<meta property="og:locale" content="zh_CN">
+
+<style>
+:root{
+  --bg:#05070d; --bg-2:#0a0f1a;
+  --surface:rgba(255,255,255,.035); --surface-2:rgba(255,255,255,.06);
+  --line:rgba(255,255,255,.09); --line-strong:rgba(255,255,255,.16);
+  --ink:#eef4ff; --ink-2:#aabbd4; --muted:#7b8ba6;
+  --accent:#22d3ee; --accent-2:#38bdf8;
+  --ok:#34d399; --warn:#fbbf24;
+  --shadow:0 24px 60px rgba(0,0,0,.55);
+  --max:820px;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]){
+    --bg:#f7f9fc; --bg-2:#eef3f9;
+    --surface:rgba(255,255,255,.9); --surface-2:#ffffff;
+    --line:#e2e9f1; --line-strong:#cdd9e6;
+    --ink:#0d1723; --ink-2:#3d4d61; --muted:#657487;
+    --accent:#0a7ea4; --accent-2:#0b6fb8;
+    --ok:#0f9d63; --warn:#b45309;
+    --shadow:0 18px 44px rgba(20,45,70,.12);
+    color-scheme: light;
+  }
+}
+[data-theme="light"]{
+  --bg:#f7f9fc; --bg-2:#eef3f9;
+  --surface:rgba(255,255,255,.9); --surface-2:#ffffff;
+  --line:#e2e9f1; --line-strong:#cdd9e6;
+  --ink:#0d1723; --ink-2:#3d4d61; --muted:#657487;
+  --accent:#0a7ea4; --accent-2:#0b6fb8;
+  --ok:#0f9d63; --warn:#b45309;
+  --shadow:0 18px 44px rgba(20,45,70,.12);
+  color-scheme: light;
+}
+[data-theme="dark"]{ color-scheme: dark; }
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:system-ui,-apple-system,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  line-height:1.75; -webkit-font-smoothing:antialiased;
+  padding-bottom:env(safe-area-inset-bottom);
+}
+img{max-width:100%; display:block}
+a{color:var(--accent); text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit; cursor:pointer}
+.wrap{max-width:var(--max); margin:0 auto; padding:0 20px}
+:focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
+
+/* 顶栏 */
+.nav{
+  position:sticky; top:0; z-index:50;
+  backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+  background:color-mix(in srgb, var(--bg) 78%, transparent);
+  border-bottom:1px solid var(--line);
+}
+.nav-in{max-width:var(--max); margin:0 auto; padding:12px 20px; display:flex; align-items:center; gap:14px}
+.brand{display:flex; align-items:center; gap:10px; font-weight:700; color:var(--ink); text-decoration:none}
+.brand:hover{text-decoration:none}
+.brand img{width:28px; height:28px; flex:0 0 auto; border-radius:7px; display:block}
+.brand span{font-size:15px}
+.nav-links{margin-left:auto; display:flex; align-items:center; gap:20px; font-size:14px}
+.nav-links a{color:var(--ink-2)}
+.nav-links a:hover{color:var(--ink); text-decoration:none}
+.theme-btn{
+  width:34px; height:34px; border-radius:10px; border:1px solid var(--line);
+  background:var(--surface); color:var(--ink-2); display:grid; place-items:center;
+}
+
+/* 正文 */
+main{padding:48px 0 72px}
+.kicker{font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); margin:0 0 10px}
+h1{font-size:clamp(28px,6vw,40px); line-height:1.25; margin:0 0 10px; letter-spacing:-.02em}
+.lede{font-size:15.5px; color:var(--ink-2); margin:0 0 8px}
+.updated{font-size:12.5px; color:var(--muted); margin:0 0 40px}
+h2{font-size:20px; margin:40px 0 12px; letter-spacing:-.01em}
+h3{font-size:16px; margin:24px 0 8px}
+p{margin:0 0 14px; color:var(--ink-2)}
+ul,ol{margin:0 0 14px; padding-left:22px; color:var(--ink-2)}
+li{margin:0 0 8px}
+strong{color:var(--ink)}
+code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Noto Sans Mono",monospace;
+  font-size:.88em; background:var(--surface-2); border:1px solid var(--line);
+  padding:1px 6px; border-radius:6px; color:var(--ink);
+}
+.card{
+  border:1px solid var(--line); border-radius:14px; background:var(--surface);
+  padding:18px 20px; margin:0 0 20px;
+}
+.card p:last-child{margin-bottom:0}
+.ok{color:var(--ok)}
+.warn{color:var(--warn)}
+.tbl{width:100%; border-collapse:collapse; font-size:13.5px; margin:0 0 20px}
+.tbl th,.tbl td{
+  text-align:left; padding:11px 14px; border-bottom:1px solid var(--line); vertical-align:top;
+}
+.tbl th{font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); font-weight:600}
+.tbl td{color:var(--ink-2)}
+.tbl td:first-child{color:var(--ink); white-space:nowrap}
+
+footer{border-top:1px solid var(--line); padding:26px 0 40px}
+.foot{display:flex; gap:18px; flex-wrap:wrap; align-items:center; font-size:13.5px; color:var(--muted)}
+.foot a{color:var(--ink-2)}
+.foot .sep{margin-left:auto}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *{transition:none !important; animation:none !important}
+}
+</style>
+</head>
+<body id="top">
+
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="index.html">
+      <img src="icon-mark.png" width="28" height="28" alt="五菱车控 APP 图标" decoding="async">
+      <span>五菱车控</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">首页</a>
+      <a href="index.html#verify">校验</a>
+      <a href="index.html#faq">常见问题</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" aria-label="切换深浅色" title="切换深浅色">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="kicker">Privacy</p>
+    <h1>隐私说明</h1>
+    <p class="lede">这一页把「数据去了哪儿」逐条写清楚。凡是涉及账号凭据的部分，都写在下面。</p>
+    <p class="updated">最后更新：2026-12-07 · 适用于五菱车控 App 全部版本与本官网</p>
+
+    <h2>一句话结论</h2>
+    <div class="card">
+      <p><strong class="ok">账号 Token 只在你的手机上，经系统级加密保存，不上传到任何第三方服务器。</strong> App 直接和你车厂的官方接口通信，中间没有开发者服务器中转。</p>
+    </div>
+
+    <h2>App 侧数据处理</h2>
+    <table class="tbl">
+      <thead><tr><th>数据</th><th>存在哪</th><th>谁能看到</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>账号 Token</td>
+          <td>本机，应用私有存储，系统级加密</td>
+          <td>只有你自己（root 设备除外）。不经过开发者服务器</td>
+        </tr>
+        <tr>
+          <td>车辆状态与控制指令</td>
+          <td>不落地保存，仅内存中转发</td>
+          <td>车厂官方服务器（这是官方接口本身的流程）</td>
+        </tr>
+        <tr>
+          <td>能耗 / 里程统计</td>
+          <td>本机</td>
+          <td>只有你自己</td>
+        </tr>
+        <tr>
+          <td>反馈提交（你主动发送时）</td>
+          <td>反馈服务器保存，便于回查进度</td>
+          <td>开发者（仅你提交的内容与日志包）</td>
+        </tr>
+        <tr>
+          <td>诊断日志（仅你主动导出/提交时）</td>
+          <td>本机 → 你提交时上传</td>
+          <td>开发者（上传前会做脱敏处理）</td>
+        </tr>
+        <tr>
+          <td>位置记录与停车轨迹</td>
+          <td>本机</td>
+          <td>只有你自己；地图服务由高德提供，调用时会按其规则传输坐标</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="card">
+      <p><strong>需要说清楚的一点：</strong>虽然 Token 存在本机，但<strong class="warn">请求本身仍然会经过车厂服务器</strong> —— App 调用的就是车厂的官方接口。车厂可以记录你的访问行为。这一点与用不用第三方客户端无关，用官方 App 时同样如此。</p>
+    </div>
+
+    <h2>官网侧</h2>
+    <ul>
+      <li>本页面与首页不设 Cookie、不做用户画像、不做登录。</li>
+      <li>首页使用 <strong>51.la</strong> 的匿名访问统计（PV / 区块浏览），仅用于了解页面哪些区块有人看。统计不涉及设备标识与个人信息。</li>
+      <li>首页版本表会请求一次 <code>gitee.com</code> 的公开接口以获取历史版本列表，请求会带上你的 IP；该请求失败时页面会回退到静态表格，不影响浏览。</li>
+      <li>下载按钮指向 <code>gitee.com</code> 的 Release 附件，浏览器会向其发起请求。</li>
+    </ul>
+
+    <h2>第三方组件</h2>
+    <table class="tbl">
+      <thead><tr><th>组件</th><th>用途</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td>高德地图 SDK</td><td>位置页地图与地址解析</td><td>调用时按高德自己的隐私规则传输坐标与设备信息</td></tr>
+        <tr><td>51.la</td><td>官网匿名访问统计</td><td>仅官网，不在 App 内</td></tr>
+        <tr><td>车厂官方接口</td><td>车况查询与远程控制</td><td>App 的核心依赖，等同官方 App 的通道</td></tr>
+      </tbody>
+    </table>
+
+    <h2>你的权利</h2>
+    <ul>
+      <li>卸载 App 即删除全部本机数据，没有云端副本需要清理。</li>
+      <li>想撤回某条反馈，直接在「我的 → 意见反馈」里说明即可。</li>
+      <li>对本说明有疑问，可以在 <a href="index.html#faq">常见问题</a> 里找到反馈入口。</li>
+    </ul>
+
+    <h2>风险提示</h2>
+    <div class="card">
+      <p>本项目为非官方第三方客户端，与上汽通用五菱及任何汽车厂商无关联、未获授权。调用官方接口属于非官方用法，极端情况下存在账号功能受限的风险。账号 Token 属敏感凭据，<strong>请勿分享给他人</strong>；公用手机不建议登录。</p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>五菱车控 · 车辆远程助手</span>
+    <a href="index.html">返回首页</a>
+    <a href="index.html#verify">校验信息</a>
+    <a class="sep" href="index.html#top">回到顶部</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  try{ var saved=localStorage.getItem('wc-theme'); if(saved) root.setAttribute('data-theme',saved); }catch(e){}
+  btn && btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark' ||
+      (!root.getAttribute('data-theme')||root.getAttribute('data-theme')==='auto') && matchMedia('(prefers-color-scheme: dark)').matches;
+    var next=dark?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{ localStorage.setItem('wc-theme',next); }catch(e){}
+  });
+})();
+</script>
+</body>
+</html>
