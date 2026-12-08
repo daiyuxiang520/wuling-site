@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-08T08:32:49+08:00",
+  "generatedAt": "2026-12-08T09:58:34+08:00",
   "source": "gitee-release",
   "releases": [
+    {
+      "vc": 348,
+      "vn": "4.74.67",
+      "tag": "v348",
+      "date": "2026-12-08",
+      "stable": false,
+      "desc": "修复车内温度显示 -40°C 的问题：车辆不上报车内温度时显示「未上报」占位。 移除详情页「车外温度」一行——数据源没有车外温度数据，此前显示的其实是空调设定温度。",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v348/wuling-assistant-v348-beta.apk",
+      "file": "wuling-assistant-v348-beta.apk"
+    },
     {
       "vc": 347,
       "vn": "4.74.66",
@@ -191,16 +201,6 @@
       "desc": "能耗页顶部新增「续航预估」—— 按你最近 7 天的实际电耗估算还能跑多远；纯电车会和车机表显续航并排对比，混动车给的是电续航（另附车显油续航）。 首页车辆卡的「综合续航」下面也加了同一句话（如…",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v269/wuling-assistant-v269.apk",
       "file": "wuling-assistant-v269.apk"
-    },
-    {
-      "vc": 268,
-      "vn": "4.72.0",
-      "tag": "v268",
-      "date": "2026-10-29",
-      "stable": false,
-      "desc": "「创意工坊」更名为「外观与布局」，并把原来的「皮肤 / 布局 / 显示」三段合并成「外观 / 布局」两段 —— 外观段按「主题 → 皮肤 → 进阶设置」分组排列，你现在改主题风格时能直接看到是…",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v268/wuling-assistant-v268-beta.apk",
-      "file": "wuling-assistant-v268-beta.apk"
     }
   ]
 }
