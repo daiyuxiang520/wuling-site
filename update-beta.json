@@ -1,10 +1,10 @@
 {
-  "versionCode": 345,
-  "versionName": "4.74.64",
-  "updateLog": "首页卡片间距更紧凑，可在「我的 → 外观与布局 → 布局 → 间距密度」里调整松紧。\n\n位置页切走再回来不再重新加载地图，进入更快。\n\n修复官方月报中行驶里程、充电量显示错位的问题。",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v345/wuling-assistant-v345-beta.apk",
+  "versionCode": 347,
+  "versionName": "4.74.66",
+  "updateLog": "保养提醒看得见了，不用再点进弹层：\n\n- 「我的」页车辆卡直接显示下次保养倒计时，临近保养（30 天内或 1000 km 内）转警示色\n- 临近保养时首页顶部出现提醒条，点正文直达「我的」页\n- 提醒条可取消：7 天 / 30 天 / 本次保养周期内 / 不再提醒，四档可选\n- 做完保养后（除永久关闭外）自动恢复提醒；换车后新车的提醒不受旧设置影响\n- 没有保养档案的车型不显示保养内容，界面无变化\n\n测试 496 条全部通过",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v347/wuling-assistant-v347-beta.apk",
   "forceUpdate": false,
-  "md5": "6517941df14e065eb819b01a6974a33f",
-  "sha256": "091d7dde3940898fcc4ebb50932ce890458d02f75de662dcca846a060b550576",
-  "sizeBytes": 7480167
+  "md5": "cd82111a472527c45ebfb49b2d0efb3f",
+  "sha256": "1dc5d0deb9b320bd3ea56a094f795576b8583281522dd7dac27d5c48e12ee07a",
+  "sizeBytes": 7496547
 }
