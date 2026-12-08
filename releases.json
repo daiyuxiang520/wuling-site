@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-07T15:52:00+08:00",
+  "generatedAt": "2026-12-08T08:32:49+08:00",
   "source": "gitee-release",
   "releases": [
+    {
+      "vc": 347,
+      "vn": "4.74.66",
+      "tag": "v347",
+      "date": "2026-12-08",
+      "stable": false,
+      "desc": "保养提醒看得见了，不用再点进弹层：",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v347/wuling-assistant-v347-beta.apk",
+      "file": "wuling-assistant-v347-beta.apk"
+    },
     {
       "vc": 345,
       "vn": "4.74.64",
@@ -191,16 +201,6 @@
       "desc": "「创意工坊」更名为「外观与布局」，并把原来的「皮肤 / 布局 / 显示」三段合并成「外观 / 布局」两段 —— 外观段按「主题 → 皮肤 → 进阶设置」分组排列，你现在改主题风格时能直接看到是…",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v268/wuling-assistant-v268-beta.apk",
       "file": "wuling-assistant-v268-beta.apk"
-    },
-    {
-      "vc": 256,
-      "vn": "4.67.0",
-      "tag": "v256",
-      "date": "2026-10-24",
-      "stable": true,
-      "desc": "详情页现在可以自定义了：点右上角「编辑」，拖动排序、开关控制显示，也可以一键套用「日常 / 长途 / 充电 / 全部」预设。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v256/wuling-assistant-v256.apk",
-      "file": "wuling-assistant-v256.apk"
     }
   ]
 }
