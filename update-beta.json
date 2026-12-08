@@ -1,10 +1,10 @@
 {
-  "versionCode": 347,
-  "versionName": "4.74.66",
-  "updateLog": "保养提醒看得见了，不用再点进弹层：\n\n- 「我的」页车辆卡直接显示下次保养倒计时，临近保养（30 天内或 1000 km 内）转警示色\n- 临近保养时首页顶部出现提醒条，点正文直达「我的」页\n- 提醒条可取消：7 天 / 30 天 / 本次保养周期内 / 不再提醒，四档可选\n- 做完保养后（除永久关闭外）自动恢复提醒；换车后新车的提醒不受旧设置影响\n- 没有保养档案的车型不显示保养内容，界面无变化\n\n测试 496 条全部通过",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v347/wuling-assistant-v347-beta.apk",
+  "versionCode": 348,
+  "versionName": "4.74.67",
+  "updateLog": "修复车内温度显示 -40°C 的问题：车辆不上报车内温度时显示「未上报」占位。\n移除详情页「车外温度」一行——数据源没有车外温度数据，此前显示的其实是空调设定温度。",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v348/wuling-assistant-v348-beta.apk",
   "forceUpdate": false,
-  "md5": "cd82111a472527c45ebfb49b2d0efb3f",
-  "sha256": "1dc5d0deb9b320bd3ea56a094f795576b8583281522dd7dac27d5c48e12ee07a",
+  "md5": "f4772314a1a4476961c889e0c5d8757b",
+  "sha256": "493d54150ceaae95cf68ed9676c0945dec7e07bdedb488a24cf74d347bc9377e",
   "sizeBytes": 7496547
 }
