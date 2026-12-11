@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-10T07:49:59+08:00",
+  "generatedAt": "2026-12-11T16:17:27+08:00",
   "source": "gitee-release",
   "releases": [
+    {
+      "vc": 349,
+      "vn": "4.74.68",
+      "tag": "v349",
+      "date": "2026-12-11",
+      "stable": false,
+      "desc": "本次测试版更新（v349 / 4.74.68）",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v349/wuling-assistant-v349-beta.apk",
+      "file": "wuling-assistant-v349-beta.apk"
+    },
     {
       "vc": 348,
       "vn": "4.74.67",
@@ -191,16 +201,6 @@
       "desc": "首页和详情页显示什么，现在都能自己选：区块可以拖动排序、单独开关，展开某个区块还能逐行关掉卡里不想要的内容。 入口统一在「我的 → 外观与布局 → 布局」。",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v277/wuling-assistant-v277.apk",
       "file": "wuling-assistant-v277.apk"
-    },
-    {
-      "vc": 269,
-      "vn": "4.73.0",
-      "tag": "v269",
-      "date": "2026-10-29",
-      "stable": true,
-      "desc": "能耗页顶部新增「续航预估」—— 按你最近 7 天的实际电耗估算还能跑多远；纯电车会和车机表显续航并排对比，混动车给的是电续航（另附车显油续航）。 首页车辆卡的「综合续航」下面也加了同一句话（如…",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v269/wuling-assistant-v269.apk",
-      "file": "wuling-assistant-v269.apk"
     }
   ]
 }
