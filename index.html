@@ -1031,7 +1031,7 @@ footer{border-top:1px solid var(--line); padding:34px 0 120px; color:var(--muted
   }
 
   /* ---------- 版本表（三级数据源） ----------
-     1) /releases.json  同源静态清单，发布时由 gen_releases.py 生成。
+     1) /releases-v2.json  同源静态清单，发布时由 gen_releases.py 生成。
         同源 = 无跨域 = 不会被 Gitee 的匿名接口限流（60 次/小时）打挂；
         同一份数据也回填进了下面的静态行，所以爬虫和真人看到的一致。
      2) Gitee 开放 API   清单过期时的实时补位。
@@ -1102,7 +1102,7 @@ footer{border-top:1px solid var(--line); padding:34px 0 120px; color:var(--muted
         if (c && c.t && Date.now() - c.t < TTL && c.d && c.d.length){ render(c.d); return; }
       }catch(e){}
       /* ① 同源清单 */
-      fetch('/releases.json?t=' + Date.now(), {cache:'no-store'})
+      fetch('/releases-v2.json?t=' + Date.now(), {cache:'no-store'})
         .then(function(r){ return r.ok ? r.json() : Promise.reject(); })
         .then(function(doc){
           var list = fromLocal(doc);
