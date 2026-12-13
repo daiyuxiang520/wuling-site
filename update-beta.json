@@ -1,10 +1,10 @@
 {
-  "versionCode": 349,
-  "versionName": "4.74.68",
-  "updateLog": "本次测试版更新（v349 / 4.74.68）\n\n一、空调控制\n· 首页「快捷控制」的空调按钮，开着时直接显示「制冷」还是「制热」。\n· 空调面板顶部也会显示「制冷中 / 制热中」。\n· 温度卡右上角显示车内实时温度。\n· 打开面板就是温度调节，不用再往下滑；快速制冷/制热收成一行。\n· 温度显示为「24°C」一整块，调温时数字不再左右跳。\n\nMD5: 792bb7b78a94f6e8e162d5fb0c937258",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v349/wuling-assistant-v349-beta.apk",
+  "versionCode": 357,
+  "versionName": "4.74.76",
+  "updateLog": "首页快捷控制也能设置「点之前先确认」了。\n「我的 → 操作确认」里可以分别关掉解锁、开窗、启动、开尾门锁的确认；桌面组件那三项也在这个页面，两组互不影响。默认全开，不设置就和以前完全一样。\nMD5: 0ab31a33dfee363747ca62f471db76dd",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v357/wuling-assistant-v357-beta.apk",
   "forceUpdate": false,
-  "md5": "792bb7b78a94f6e8e162d5fb0c937258",
-  "sha256": "fbdd9f133f93d5a94b02f63a74a72842bf6e90cce3254a850568287ebe77ecdf",
-  "sizeBytes": 7496551
+  "md5": "0ab31a33dfee363747ca62f471db76dd",
+  "sha256": "6fe891f05c039b947f4a91873ef3da574442015721fd16b1ddc33e49e0cc49ef",
+  "sizeBytes": 7512931
 }
