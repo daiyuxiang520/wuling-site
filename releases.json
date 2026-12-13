@@ -1,7 +1,17 @@
 {
-  "generatedAt": "2026-12-11T16:17:27+08:00",
+  "generatedAt": "2026-12-14T00:42:00+08:00",
   "source": "gitee-release",
   "releases": [
+    {
+      "vc": 357,
+      "vn": "4.74.76",
+      "tag": "v357",
+      "date": "2026-12-14",
+      "stable": false,
+      "desc": "首页快捷控制也能设置「点之前先确认」了。 「我的 → 操作确认」里可以分别关掉解锁、开窗、启动、开尾门锁的确认；桌面组件那三项也在这个页面，两组互不影响。默认全开，不设置就和以前完全一样。 M…",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v357/wuling-assistant-v357-beta.apk",
+      "file": "wuling-assistant-v357-beta.apk"
+    },
     {
       "vc": 349,
       "vn": "4.74.68",
@@ -191,16 +201,6 @@
       "desc": "「我的」页的图标现在全部跟着主题色走了。之前只有「API Token」和「外观与布局」两个会随皮肤变色， 其余一直是灰色 —— 换皮肤时看着像没生效。",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v278/wuling-assistant-v278.apk",
       "file": "wuling-assistant-v278.apk"
-    },
-    {
-      "vc": 277,
-      "vn": "4.73.8",
-      "tag": "v277",
-      "date": "2026-10-31",
-      "stable": true,
-      "desc": "首页和详情页显示什么，现在都能自己选：区块可以拖动排序、单独开关，展开某个区块还能逐行关掉卡里不想要的内容。 入口统一在「我的 → 外观与布局 → 布局」。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v277/wuling-assistant-v277.apk",
-      "file": "wuling-assistant-v277.apk"
     }
   ]
 }
