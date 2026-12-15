@@ -368,6 +368,7 @@ footer{border-top:1px solid var(--line); padding:34px 0 120px; color:var(--muted
 .article ul,.article ol{padding-left:20px}
 .article li{margin:4px 0}
 .article a{color:var(--accent)}
+.article a.btn{color:var(--accent-ink)}
 .article code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px; background:var(--surface-2); border:1px solid var(--line); border-radius:6px; padding:1px 5px}
 .changelog{display:flex; flex-direction:column; gap:14px}
 .cl-item{border:1px solid var(--line); border-radius:16px; background:var(--surface); padding:16px 18px}
