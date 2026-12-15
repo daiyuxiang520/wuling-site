@@ -1,10 +1,10 @@
 {
-  "versionCode": 357,
-  "versionName": "4.74.76",
-  "updateLog": "首页快捷控制也能设置「点之前先确认」了。\n「我的 → 操作确认」里可以分别关掉解锁、开窗、启动、开尾门锁的确认；桌面组件那三项也在这个页面，两组互不影响。默认全开，不设置就和以前完全一样。\nMD5: 0ab31a33dfee363747ca62f471db76dd",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v357/wuling-assistant-v357-beta.apk",
+  "versionCode": 359,
+  "versionName": "4.74.78",
+  "updateLog": "充电时点首页的充电条，可以查看电池详细信息：电量、充电功率、剩余时间、电池健康与温度。\n「我的 → 外观与布局」的背景图预览可点开缩放；能耗趋势可点「展开大图」缩放查看。\nNFC 标签可以分享给家人的手机：卡片旁点「分享」，另一台手机在 NFC 车控里点「导入其他手机的标签」粘贴即可。\nMD5: 17b62c2d13aab8185b679d384ae05d70",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v359/wuling-assistant-v359-beta.apk",
   "forceUpdate": false,
-  "md5": "0ab31a33dfee363747ca62f471db76dd",
-  "sha256": "6fe891f05c039b947f4a91873ef3da574442015721fd16b1ddc33e49e0cc49ef",
-  "sizeBytes": 7512931
+  "md5": "17b62c2d13aab8185b679d384ae05d70",
+  "sha256": "32034aa35fa9a64c20fec6b66509a5eb51cd59b5e8f67e223a97d85a36cdb6c6",
+  "sizeBytes": 7762819
 }
