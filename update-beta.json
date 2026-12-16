@@ -1,10 +1,10 @@
 {
-  "versionCode": 359,
-  "versionName": "4.74.78",
-  "updateLog": "充电时点首页的充电条，可以查看电池详细信息：电量、充电功率、剩余时间、电池健康与温度。\n「我的 → 外观与布局」的背景图预览可点开缩放；能耗趋势可点「展开大图」缩放查看。\nNFC 标签可以分享给家人的手机：卡片旁点「分享」，另一台手机在 NFC 车控里点「导入其他手机的标签」粘贴即可。\nMD5: 17b62c2d13aab8185b679d384ae05d70",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v359/wuling-assistant-v359-beta.apk",
+  "versionCode": 364,
+  "versionName": "4.74.83",
+  "updateLog": "电池信息页加了动效：充电时电量数字平滑滚动、电量条流光、图标呼吸；首页和能耗等页面的数字与过渡也更顺了。\n动力类型修正：插混车型不再显示成「增程」。\n电池电流不再显示负号（-78 A → 78 A）。\nMD5: 93eb9490fdd7418b027149582c4bdda7",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v364/wuling-assistant-v364-beta.apk",
   "forceUpdate": false,
-  "md5": "17b62c2d13aab8185b679d384ae05d70",
-  "sha256": "32034aa35fa9a64c20fec6b66509a5eb51cd59b5e8f67e223a97d85a36cdb6c6",
-  "sizeBytes": 7762819
+  "md5": "93eb9490fdd7418b027149582c4bdda7",
+  "sha256": "cd7768320d1086fad0bbbe75ed32351a515ef926d70628a546a8968fdc8f79f8",
+  "sizeBytes": 7779207
 }
