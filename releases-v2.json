@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-16T00:24:51+08:00",
+  "generatedAt": "2026-12-16T19:10:08+08:00",
   "source": "gitee-release",
   "releases": [
+    {
+      "vc": 364,
+      "vn": "4.74.83",
+      "tag": "v364",
+      "date": "2026-12-16",
+      "stable": false,
+      "desc": "电池信息页加了动效：充电时电量数字平滑滚动、电量条流光、图标呼吸；首页和能耗等页面的数字与过渡也更顺了。 动力类型修正：插混车型不再显示成「增程」。 电池电流不再显示负号（-78 A → 78…",
+      "full": "电池信息页加了动效：充电时电量数字平滑滚动、电量条流光、图标呼吸；首页和能耗等页面的数字与过渡也更顺了。\n动力类型修正：插混车型不再显示成「增程」。\n电池电流不再显示负号（-78 A → 78 A）。\nMD5: 93eb9490fdd7418b027149582c4bdda7",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v364/wuling-assistant-v364-beta.apk",
+      "file": "wuling-assistant-v364-beta.apk"
+    },
     {
       "vc": 359,
       "vn": "4.74.78",
@@ -210,17 +221,6 @@
       "full": "续航预估的样本天数现在可以任意调了（7~30 天）。\n\n点「按最近 14 天」那一行会弹出滑杆，拖到想要的天数松手即生效，7 / 14 / 30 三个常用值仍保留为快捷按钮。\n\n天数越短越灵敏——最近跑一趟高速会立刻反映在数字上；越长越稳——能跨过偶发长途的影响，更接近这辆车的常态。\n\n另外修了一个切换无效的问题：之前从 14 天切到 7 天，数字有时不跟着变，是当日缓存没按天数区分。",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v303/wuling-assistant-v303-beta.apk",
       "file": "wuling-assistant-v303-beta.apk"
-    },
-    {
-      "vc": 291,
-      "vn": "4.74.10",
-      "tag": "v291",
-      "date": "2026-11-02",
-      "stable": true,
-      "desc": "桌面新增 1×1 车控方块：锁车、解锁、启动各一个，放桌面上点一下就行（解锁和启动会先弹确认框）。",
-      "full": "桌面新增 1×1 车控方块：锁车、解锁、启动各一个，放桌面上点一下就行（解锁和启动会先弹确认框）。\n\n「我的」和「设置」页的图标现在全部跟着主题色走 —— 之前只有两个会随皮肤变色，其余一直是灰的。\n\n修了一个会让 App 直接消失的崩溃：从桌面小组件或快捷方式冷启动、正好赶上后台刷新失败时触发。\n\nMD5: a51ba59bb93b2a2de3a23bd094f4aba7",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v291/wuling-assistant-v291.apk",
-      "file": "wuling-assistant-v291.apk"
     }
   ]
 }
