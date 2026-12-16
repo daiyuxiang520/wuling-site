@@ -64,6 +64,17 @@
   <div class="wrap">
     <div class="changelog">
 <!-- CHANGELOG:BEGIN 由 gen_releases.py 自动写入，请勿手改本段 -->
+      <article class="cl-item" id="v364">
+        <div class="cl-head">
+          <span class="cl-ver">v364 · 4.74.83</span>
+          <span class="tag beta">测试</span>
+          <span class="cl-date">2026-12-16</span>
+        </div>
+        <p class="cl-desc">电池信息页加了动效：充电时电量数字平滑滚动、电量条流光、图标呼吸；首页和能耗等页面的数字与过渡也更顺了。
+动力类型修正：插混车型不再显示成「增程」。
+电池电流不再显示负号（-78 A → 78 A）。
+MD5: 93eb9490fdd7418b027149582c4bdda7</p>
+      </article>
       <article class="cl-item" id="v359">
         <div class="cl-head">
           <span class="cl-ver">v359 · 4.74.78</span>
@@ -271,20 +282,6 @@ MD5: d496e823524db1cd762b22a55fbccce6</p>
 天数越短越灵敏——最近跑一趟高速会立刻反映在数字上；越长越稳——能跨过偶发长途的影响，更接近这辆车的常态。
 
 另外修了一个切换无效的问题：之前从 14 天切到 7 天，数字有时不跟着变，是当日缓存没按天数区分。</p>
-      </article>
-      <article class="cl-item" id="v291">
-        <div class="cl-head">
-          <span class="cl-ver">v291 · 4.74.10</span>
-          <span class="tag stable">正式</span>
-          <span class="cl-date">2026-11-02</span>
-        </div>
-        <p class="cl-desc">桌面新增 1×1 车控方块：锁车、解锁、启动各一个，放桌面上点一下就行（解锁和启动会先弹确认框）。
-
-「我的」和「设置」页的图标现在全部跟着主题色走 —— 之前只有两个会随皮肤变色，其余一直是灰的。
-
-修了一个会让 App 直接消失的崩溃：从桌面小组件或快捷方式冷启动、正好赶上后台刷新失败时触发。
-
-MD5: a51ba59bb93b2a2de3a23bd094f4aba7</p>
       </article>
 <!-- CHANGELOG:END -->
     </div>
