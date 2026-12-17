@@ -1,10 +1,10 @@
 {
-  "versionCode": 364,
-  "versionName": "4.74.83",
-  "updateLog": "电池信息页加了动效：充电时电量数字平滑滚动、电量条流光、图标呼吸；首页和能耗等页面的数字与过渡也更顺了。\n动力类型修正：插混车型不再显示成「增程」。\n电池电流不再显示负号（-78 A → 78 A）。\nMD5: 93eb9490fdd7418b027149582c4bdda7",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v364/wuling-assistant-v364-beta.apk",
+  "versionCode": 366,
+  "versionName": "4.74.85",
+  "updateLog": "空调面板「温度」右上角会显示车内实时温度；车辆没有上报温度时不显示。\nMD5: 78403c47b0abb6b85cb693927dfd591b",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v366/wuling-assistant-v366-beta.apk",
   "forceUpdate": false,
-  "md5": "93eb9490fdd7418b027149582c4bdda7",
-  "sha256": "cd7768320d1086fad0bbbe75ed32351a515ef926d70628a546a8968fdc8f79f8",
-  "sizeBytes": 7779207
+  "md5": "78403c47b0abb6b85cb693927dfd591b",
+  "sha256": "d56e292dde46a115157ee40b04507b8dbdb8d0a98dcca7c01d0619e530ac014d",
+  "sizeBytes": 5698393
 }
