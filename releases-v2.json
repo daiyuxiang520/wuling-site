@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2026-12-16T19:10:08+08:00",
+  "generatedAt": "2026-12-17T14:31:43+08:00",
   "source": "gitee-release",
   "releases": [
+    {
+      "vc": 366,
+      "vn": "4.74.85",
+      "tag": "v366",
+      "date": "2026-12-17",
+      "stable": false,
+      "desc": "空调面板「温度」右上角会显示车内实时温度；车辆没有上报温度时不显示。 MD5: 78403c47b0abb6b85cb693927dfd591b",
+      "full": "空调面板「温度」右上角会显示车内实时温度；车辆没有上报温度时不显示。\nMD5: 78403c47b0abb6b85cb693927dfd591b",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v366/wuling-assistant-v366-beta.apk",
+      "file": "wuling-assistant-v366-beta.apk"
+    },
     {
       "vc": 364,
       "vn": "4.74.83",
@@ -210,17 +221,6 @@
       "full": "修复「检查更新」和「公告」偶尔变慢的问题：移除了一个已失效的服务器，现在直接走 Gitee，不再先等一次失败请求。\n\n下载源同步简化为 Gitee 单一来源。",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v304/wuling-assistant-v304-beta.apk",
       "file": "wuling-assistant-v304-beta.apk"
-    },
-    {
-      "vc": 303,
-      "vn": "4.74.22",
-      "tag": "v303",
-      "date": "2026-11-06",
-      "stable": false,
-      "desc": "续航预估的样本天数现在可以任意调了（7~30 天）。",
-      "full": "续航预估的样本天数现在可以任意调了（7~30 天）。\n\n点「按最近 14 天」那一行会弹出滑杆，拖到想要的天数松手即生效，7 / 14 / 30 三个常用值仍保留为快捷按钮。\n\n天数越短越灵敏——最近跑一趟高速会立刻反映在数字上；越长越稳——能跨过偶发长途的影响，更接近这辆车的常态。\n\n另外修了一个切换无效的问题：之前从 14 天切到 7 天，数字有时不跟着变，是当日缓存没按天数区分。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v303/wuling-assistant-v303-beta.apk",
-      "file": "wuling-assistant-v303-beta.apk"
     }
   ]
 }
