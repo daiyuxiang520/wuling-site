@@ -1,10 +1,10 @@
 {
-  "versionCode": 366,
-  "versionName": "4.74.85",
-  "updateLog": "空调面板「温度」右上角会显示车内实时温度；车辆没有上报温度时不显示。\nMD5: 78403c47b0abb6b85cb693927dfd591b",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v366/wuling-assistant-v366-beta.apk",
+  "versionCode": 367,
+  "versionName": "4.74.86",
+  "updateLog": "修复更新弹窗点「稍后」后，每次打开 App 又会弹同一个版本的问题：现在同一个版本不再重复提示，有新版本时仍会正常提示。\nMD5: ff96ef01cba6e23d61a392035f39db5e",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v367/wuling-assistant-v367-beta.apk",
   "forceUpdate": false,
-  "md5": "78403c47b0abb6b85cb693927dfd591b",
-  "sha256": "d56e292dde46a115157ee40b04507b8dbdb8d0a98dcca7c01d0619e530ac014d",
-  "sizeBytes": 5698393
+  "md5": "ff96ef01cba6e23d61a392035f39db5e",
+  "sha256": "45e6de76dbfc35fce417840e44ec7a6c491d8683f51b0abd3a9c575146b6a1c7",
+  "sizeBytes": 5698389
 }
