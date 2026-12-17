@@ -64,6 +64,15 @@
   <div class="wrap">
     <div class="changelog">
 <!-- CHANGELOG:BEGIN 由 gen_releases.py 自动写入，请勿手改本段 -->
+      <article class="cl-item" id="v366">
+        <div class="cl-head">
+          <span class="cl-ver">v366 · 4.74.85</span>
+          <span class="tag beta">测试</span>
+          <span class="cl-date">2026-12-17</span>
+        </div>
+        <p class="cl-desc">空调面板「温度」右上角会显示车内实时温度；车辆没有上报温度时不显示。
+MD5: 78403c47b0abb6b85cb693927dfd591b</p>
+      </article>
       <article class="cl-item" id="v364">
         <div class="cl-head">
           <span class="cl-ver">v364 · 4.74.83</span>
@@ -268,20 +277,6 @@ MD5: d496e823524db1cd762b22a55fbccce6</p>
         <p class="cl-desc">修复「检查更新」和「公告」偶尔变慢的问题：移除了一个已失效的服务器，现在直接走 Gitee，不再先等一次失败请求。
 
 下载源同步简化为 Gitee 单一来源。</p>
-      </article>
-      <article class="cl-item" id="v303">
-        <div class="cl-head">
-          <span class="cl-ver">v303 · 4.74.22</span>
-          <span class="tag beta">测试</span>
-          <span class="cl-date">2026-11-06</span>
-        </div>
-        <p class="cl-desc">续航预估的样本天数现在可以任意调了（7~30 天）。
-
-点「按最近 14 天」那一行会弹出滑杆，拖到想要的天数松手即生效，7 / 14 / 30 三个常用值仍保留为快捷按钮。
-
-天数越短越灵敏——最近跑一趟高速会立刻反映在数字上；越长越稳——能跨过偶发长途的影响，更接近这辆车的常态。
-
-另外修了一个切换无效的问题：之前从 14 天切到 7 天，数字有时不跟着变，是当日缓存没按天数区分。</p>
       </article>
 <!-- CHANGELOG:END -->
     </div>
