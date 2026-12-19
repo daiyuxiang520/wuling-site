@@ -1,0 +1,14 @@
+{
+  "build": 13,
+  "version": "1.5.5",
+  "minOS": "17.0",
+  "date": "2026-12-19",
+  "notes": "新增 App 内更新检测：\n• 每天自动检查一次稳定版更新（打开 App / 回到前台时触发），也可在「我的 → 关于 → 检查更新」手动检查；\n• 发现新版本时弹出更新说明、发布日期、安装包大小与 MD5 / SHA-256，可直接下载 IPA、复制下载链接、查看安装说明或跳过此版本；\n• iOS 版为未签名 IPA，点击下载会在浏览器打开，需用签名工具重新签名安装，不会自动覆盖。",
+  "size": 1437599,
+  "md5": "b0b42408a7d2104ad205baf5586a5199",
+  "sha256": "18f51cceb9c7c987e59aaccd33cb728554b6a0531d28f0736dd2f4355028d4e7",
+  "ipaUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/ios-v1.5.5/wuling-ios-v1.5.5-unsigned.ipa",
+  "mirrorUrl": "https://github.com/daiyuxiang520/wuling-site/releases/download/ios-v1.5.5/wuling-ios-v1.5.5-unsigned.ipa",
+  "pageUrl": "https://wulingchekong.ccwu.cc/ios.html",
+  "force": false
+}
