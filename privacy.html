@@ -158,7 +158,7 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     <p class="kicker">Privacy</p>
     <h1>隐私说明</h1>
     <p class="lede">这一页把「数据去了哪儿」逐条写清楚。凡是涉及账号凭据的部分，都写在下面。</p>
-    <p class="updated">最后更新：2026-12-07 · 适用于五菱车控 App 全部版本与本官网</p>
+    <p class="updated">最后更新：2026-12-19 · 适用于五菱车控 App 安卓版 / iOS 版与本官网</p>
 
     <h2>一句话结论</h2>
     <div class="card">
@@ -166,12 +166,18 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     </div>
 
     <h2>App 侧数据处理</h2>
+    <p class="lede">安卓版与 iOS 版采用同一口径：账号凭据与本地设置只存在你的设备上，请求直接发往车厂官方接口。iOS 版的具体差异如下：</p>
+    <ul>
+      <li><b>自动重新登录</b>：开启后，登录用的手机号与密码经系统 <strong>Keychain</strong> 保存，仅用于 Token 失效时向官方登录接口静默重新登录；可在「我的」页随时关闭，退出登录会清除已保存凭据。</li>
+      <li><b>统计</b>：iOS 版集成友盟+ U-App 移动统计（匿名安装量、页面与操作事件、崩溃分析），仅在你在首次启动的隐私弹窗点击「同意并继续」后才初始化；未同意前不会采集。</li>
+      <li><b>地图</b>：iOS 版位置页使用 Apple 地图显示与跳转，不集成高德 SDK。</li>
+    </ul>
     <table class="tbl">
       <thead><tr><th>数据</th><th>存在哪</th><th>谁能看到</th></tr></thead>
       <tbody>
         <tr>
           <td>账号 Token</td>
-          <td>本机，应用私有存储，系统级加密</td>
+          <td>本机，应用私有存储；启用自动重登时账号密码存于系统 Keychain / Keystore</td>
           <td>只有你自己（root 设备除外）。不经过开发者服务器</td>
         </tr>
         <tr>
@@ -218,7 +224,9 @@ footer{border-top:1px solid var(--line); padding:26px 0 40px}
     <table class="tbl">
       <thead><tr><th>组件</th><th>用途</th><th>说明</th></tr></thead>
       <tbody>
-        <tr><td>高德地图 SDK</td><td>位置页地图与地址解析</td><td>调用时按高德自己的隐私规则传输坐标与设备信息</td></tr>
+        <tr><td>高德地图 SDK</td><td>安卓版位置页地图与地址解析</td><td>调用时按高德自己的隐私规则传输坐标与设备信息</td></tr>
+        <tr><td>Apple 地图</td><td>iOS 版位置页显示与跳转</td><td>由 iOS 系统提供，按 Apple 隐私规则处理</td></tr>
+        <tr><td>友盟+ U-App（UMCommon）</td><td>安卓 / iOS 版匿名统计与崩溃分析</td><td>同意隐私政策后初始化；仅上报匿名事件、设备型号与版本，不上报账号与位置</td></tr>
         <tr><td>51.la</td><td>官网匿名访问统计</td><td>仅官网，不在 App 内</td></tr>
         <tr><td>车厂官方接口</td><td>车况查询与远程控制</td><td>App 的核心依赖，等同官方 App 的通道</td></tr>
       </tbody>
