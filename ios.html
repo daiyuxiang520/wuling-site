@@ -135,7 +135,8 @@
         <h2 style="font-size:20px">签名后装不上？试兼容版 IPA</h2>
         <p>
           兼容版去掉了桌面小组件与锁屏实时活动扩展（PlugIns），只保留主 App，所有核心功能（车况、远程车控、充电、能耗、胎压）照常可用，
-          更适合不支持签扩展的手机端签名工具。<span id="iosCompatSize">1,276,019 字节 · 约 1.22 MiB</span>
+          更适合不支持签扩展的手机端签名工具。<span id="iosCompatSize">1,276,019 字节 · 约 1.22 MiB</span><br>
+          <b>注意：</b>兼容版不含桌面小组件与锁屏实时活动；如果你之前装过标准版并添加过小组件，改装兼容版后桌面上的旧小组件会一直显示灰色占位，请长按移除。需要小组件请安装标准版。
         </p>
         <p class="ios-meta">
           兼容版 MD5 <code id="iosCompatMd5">f6dfa9b3e375b86f79d25b62d7502242</code>，SHA-256 <code id="iosCompatSha" style="word-break:break-all">0344ac03f8f068295e3c4fa80beae82ae86975c6f0e66c9eef343c592eb2591b</code>
@@ -333,6 +334,17 @@
             <b>3）清理旧签名：</b>删除手机上旧 App / 带云图标的残留，确认系统「设置 → 隐私与安全性 → 开发者模式」已开启，再重新安装。<br>
             <b>4）Apple ID 限制：</b>免费账号一台设备同期最多保留 3 个自签应用，每个 7 天；删掉不用的或换 Apple ID。<br>
             <b>5）设备版本：</b>iOS 版最低要求 iOS 17.0，iPhone 专用，不支持 iPad。
+          </div>
+        </details>
+      </div>
+      <div class="qa">
+        <details>
+          <summary>桌面小组件一直是灰色占位 / 不显示数据怎么办？</summary>
+          <div class="a">
+            <b>1）确认装的是标准版：</b>「兼容版（无小组件）」没有小组件扩展，桌面只会有灰色占位；需要小组件请改装<b>标准版</b>，并用 Sideloadly / AltStore 等能同时重签扩展的工具签名。<br>
+            <b>2）移除并重新添加：</b>重签或升级后，iOS 会保留旧签名对应的旧组件实例。长按旧小组件 → 移除小组件，重启手机，再从桌面小组件库重新添加，并在「编辑小组件」里粘贴 App「我的 → API Token」的最新 Token。<br>
+            <b>3）刷新一次：</b>打开 App 回到首页刷新车况（会同时触发小组件刷新），确认 Token 未因自动重登而变化；低电量模式下系统可能暂停小组件刷新。<br>
+            <b>4）仍不行：</b>卸载 App 后重新签名安装、重新添加小组件；若还是占位，多半是签名工具没有重签 <code>PlugIns/WulingWidgets.appex</code>，请换 Sideloadly / AltStore。
           </div>
         </details>
       </div>
