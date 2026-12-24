@@ -1,10 +1,10 @@
 {
-  "versionCode": 367,
-  "versionName": "4.74.86",
-  "updateLog": "修复更新弹窗点「稍后」后，每次打开 App 又会弹同一个版本的问题：现在同一个版本不再重复提示，有新版本时仍会正常提示。\nMD5: ff96ef01cba6e23d61a392035f39db5e",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v367/wuling-assistant-v367-beta.apk",
+  "versionCode": 369,
+  "versionName": "4.74.88",
+  "updateLog": "修复昨日里程有时显示「未上报」的问题：已取到的昨日里程不再被车况轮询冲掉。更新安装前增加版本校验，避免装到旧版本。\nMD5: 44fb444ca6536f25c56fc4e0437a770d",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v369/wuling-assistant-v369-beta.apk",
   "forceUpdate": false,
-  "md5": "ff96ef01cba6e23d61a392035f39db5e",
-  "sha256": "45e6de76dbfc35fce417840e44ec7a6c491d8683f51b0abd3a9c575146b6a1c7",
-  "sizeBytes": 5698389
+  "md5": "44fb444ca6536f25c56fc4e0437a770d",
+  "sha256": "604e0c2e914b58d9275bbc3d67f71e53d8da60f7a043c3f12b20bf22f871f626",
+  "sizeBytes": 5698393
 }
