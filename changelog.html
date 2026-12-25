@@ -291,7 +291,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.6.5 · build 23</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-25</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>修复位置地图标记偏移</b>
 • 车端上报的是 WGS84 原始 GPS 坐标，Apple 地图在国内使用 GCJ-02 底图；位置页现在与安卓版一致先做 WGS84 → GCJ-02 纠偏，再显示车标与坐标；
@@ -304,7 +303,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.6.4 · build 22</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-25</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>iOS 加入「意见反馈」</b>
 • 新入口：「我的 → 数据与设置 → 意见反馈」，支持问题反馈 / 功能建议，直接提交给开发者，无需切换应用；
@@ -317,7 +315,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.6.3 · build 21</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-24</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>补齐远程启动与预约充电</b>
 • 首页快捷控制新增「启动 / 已上电」：调用官方授权启动接口（ignition/authorize），带二次确认（可在「我的 → 操作确认 → 启动前确认」关闭/开启）；车辆已上电时按钮显示「已上电」并在车辆卡显示已上电标识；
@@ -330,7 +327,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.6.2 · build 20</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-23</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>能耗趋势图细节修复</b>
 • 修复油电堆叠柱超出图表、向上覆盖「充电」统计卡的问题：Y 轴上限现在按同一月份「耗电量 + 耗油量折算」的堆叠总高计算，并留出 18% 余量；
@@ -342,7 +338,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.6.1 · build 19</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-23</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>修复能耗页图表空白与年份显示</b>
 • 修复「能耗趋势」柱状图与「能量构成」饼图在部分设备上只显示标题和图例、图表区域空白的问题：图表改用具体的 Identifiable 数据项、显式 Y 轴范围与完整宽度约束，兼容 iOS 26/27 的 Swift Charts 渲染；
@@ -354,7 +349,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.6.0 · build 18</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-23</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>能耗显示优化</b>
 • 官方月报兜底更准确：日 / 年视图按所选日期与年份取对应月份；当月尚未结算时自动回退显示上一个已结算月，并标注「上月已结算」；
@@ -369,7 +363,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.5.9 · build 17</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-23</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>小组件使用提示与兼容版识别</b>
 • 「我的」页会检测当前安装包是否包含小组件扩展：标准版显示「桌面小组件」，兼容版显示「桌面小组件（兼容版不含）」并提示需安装标准版；
@@ -382,7 +375,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.5.8 · build 16</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-22</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>修复纯电车型被误判成混动</b>
 • 与安卓版统一动力类型判定顺序：混动/燃油文本 → physicsEngine（1=纯电直接判定无油，2/3/4=混动，5=燃油）→ 纯电文本 → 油量数值兜底；
@@ -395,7 +387,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.5.7 · build 15</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-20</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>修复「签名后装不上」并新增兼容版安装包</b>
 • 重新打包并清除了内嵌友盟框架残留的厂商签名（_CodeSignature 与 Mach-O 签名），避免部分签名工具误判已签名而跳过重签；
@@ -408,7 +399,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.5.6 · build 14</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-19</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>小组件新增油量显示</b>
 • 小号与中号桌面小组件现在会显示油量百分比与橙色油量进度条、燃油续航，以及纯电续航与综合续航；
@@ -420,7 +410,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.5.5 · build 13</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-19</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>新增 App 内更新检测</b>
 • 每天自动检查一次稳定版更新（打开 App / 回到前台时触发），也可在「我的 → 关于 → 检查更新」手动检查；
@@ -432,7 +421,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.5.4 · build 12</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-19</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>接入专项胎压接口</b>
 接入官方专项胎压接口，车辆页可显示四轮胎压与轮胎温度；胎压失败不影响主车况。</p>
@@ -442,7 +430,6 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
           <span class="cl-ver">v1.5.3 · build 11</span>
           <span class="tag stable">iOS 自用</span>
           <span class="cl-date">2026-12-19</span>
-          <a class="cl-date" href="ios.html#ios-verify" style="margin-left:auto;color:var(--accent)">下载 / 校验</a>
         </div>
         <p class="cl-desc"><b>首页油电对称布局与官网 iOS 页上线</b>
 首页混动车型改为「综合续航 + 电量 / 油量对称双行」；油量与电量进度条统一高度和动画。
