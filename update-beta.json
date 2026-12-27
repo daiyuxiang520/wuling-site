@@ -1,10 +1,10 @@
 {
-  "versionCode": 369,
-  "versionName": "4.74.88",
-  "updateLog": "修复昨日里程有时显示「未上报」的问题：已取到的昨日里程不再被车况轮询冲掉。更新安装前增加版本校验，避免装到旧版本。\nMD5: 44fb444ca6536f25c56fc4e0437a770d",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v369/wuling-assistant-v369-beta.apk",
+  "versionCode": 378,
+  "versionName": "4.74.97",
+  "updateLog": "新增座椅加热 / 通风控制入口：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。\n底部导航支持左右滑动切换并带回弹；「车窗未关」提醒可点 ✕ 关闭。\n注意：座椅加热 / 通风尚未实测能否控制成功（此前接口返回网关超时），欢迎测试后反馈结果。\nMD5: 79a1954643da5e007afb5e8716769080",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v378/wuling-assistant-v378-beta.apk",
   "forceUpdate": false,
-  "md5": "44fb444ca6536f25c56fc4e0437a770d",
-  "sha256": "604e0c2e914b58d9275bbc3d67f71e53d8da60f7a043c3f12b20bf22f871f626",
-  "sizeBytes": 5698393
+  "md5": "79a1954643da5e007afb5e8716769080",
+  "sha256": "c73e7d1c8c31bfef9b7518319249103fa4ad7317c0f1b69d01251bf9c499dfda",
+  "sizeBytes": 5731805
 }
