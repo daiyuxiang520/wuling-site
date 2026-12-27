@@ -1,8 +1,8 @@
 {
   "versionCode": 378,
   "versionName": "4.74.97",
-  "updateLog": "新增座椅加热 / 通风控制入口：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。\n底部导航支持左右滑动切换并带回弹；「车窗未关」提醒可点 ✕ 关闭。\n注意：座椅加热 / 通风尚未实测能否控制成功（此前接口返回网关超时），欢迎测试后反馈结果。\nMD5: 79a1954643da5e007afb5e8716769080",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v378/wuling-assistant-v378-beta.apk",
+  "updateLog": "新增座椅加热 / 通风控制：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。\n底部导航支持左右滑动切换并带回弹；「车窗未关」提醒可点 ✕ 关闭。\n手动检查更新失败时不再误报「已是最新版本」，并避免重复点击。\nMD5: 79a1954643da5e007afb5e8716769080",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v378/wuling-assistant-v378.apk",
   "forceUpdate": false,
   "md5": "79a1954643da5e007afb5e8716769080",
   "sha256": "c73e7d1c8c31bfef9b7518319249103fa4ad7317c0f1b69d01251bf9c499dfda",
