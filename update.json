@@ -1,10 +1,10 @@
 {
-  "versionCode": 378,
-  "versionName": "4.74.97",
-  "updateLog": "新增座椅加热 / 通风控制：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。\n底部导航支持左右滑动切换并带回弹；「车窗未关」提醒可点 ✕ 关闭。\n手动检查更新失败时不再误报「已是最新版本」，并避免重复点击。\nMD5: 79a1954643da5e007afb5e8716769080",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v378/wuling-assistant-v378.apk",
+  "versionCode": 379,
+  "versionName": "4.74.98",
+  "updateLog": "修复关闭座椅加热 / 通风后界面仍显示为开启的问题。\n新增座椅加热 / 通风控制：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。\n底部导航支持左右滑动切换；「车窗未关」提醒可点 ✕ 关闭。\nMD5: a9e9a74fffa8eb62e1f34846cac7dd60",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v379/wuling-assistant-v379.apk",
   "forceUpdate": false,
-  "md5": "79a1954643da5e007afb5e8716769080",
-  "sha256": "c73e7d1c8c31bfef9b7518319249103fa4ad7317c0f1b69d01251bf9c499dfda",
-  "sizeBytes": 5731805
+  "md5": "a9e9a74fffa8eb62e1f34846cac7dd60",
+  "sha256": "9f9a3bbbaeaef15e7f70a33630509915969303b999bea1a6fac1db1d325e6568",
+  "sizeBytes": 5731801
 }
