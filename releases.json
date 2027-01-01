@@ -1,7 +1,73 @@
 {
-  "generatedAt": "2026-12-24T19:43:59+08:00",
+  "generatedAt": "2027-01-01T18:16:58+08:00",
   "source": "gitee-release",
   "releases": [
+    {
+      "vc": 406,
+      "vn": "4.76.15",
+      "tag": "v406",
+      "date": "2027-01-01",
+      "stable": true,
+      "desc": "新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数、充电记录与月报、可选电费估算；改进后台保活（不受 6 小时限制、掉线自动拉起…",
+      "full": "新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数、充电记录与月报、可选电费估算；改进后台保活（不受 6 小时限制、掉线自动拉起），并修复上版蓝牙数字钥匙握手长度误判导致的连接失败。\nMD5: e9713e663463c49734833805e54913f9",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v406/wuling-assistant-v406.apk",
+      "file": "wuling-assistant-v406.apk"
+    },
+    {
+      "vc": 395,
+      "vn": "4.76.4",
+      "tag": "v395",
+      "date": "2026-12-31",
+      "stable": false,
+      "desc": "安全与稳定性加固版：修复 NFC 标签被伪造触发的问题，碰卡控车需先解锁手机，启动授权需验证身份；修复部分页面卡顿、通知被覆盖与后台耗电问题，更新安装增加完整性校验。 蓝牙数字钥匙与 NFC…",
+      "full": "安全与稳定性加固版：修复 NFC 标签被伪造触发的问题，碰卡控车需先解锁手机，启动授权需验证身份；修复部分页面卡顿、通知被覆盖与后台耗电问题，更新安装增加完整性校验。\n蓝牙数字钥匙与 NFC 新校验尚未真机实测，如遇无感解锁/碰卡异常请反馈。\nMD5: 3111ca6a51bcee09f488625b941952ab",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v395/wuling-assistant-v395-beta.apk",
+      "file": "wuling-assistant-v395-beta.apk"
+    },
+    {
+      "vc": 390,
+      "vn": "4.75.9",
+      "tag": "v390",
+      "date": "2026-12-28",
+      "stable": false,
+      "desc": "位置页地图：新增原生高德地图（填 Android 平台 Key 后启用），拖动地图不再误切页面。 地图工具不再折叠：2D/3D 切换和人车同屏直接常驻左下角；重绘了这两组图标。 人车同屏不再过…",
+      "full": "位置页地图：新增原生高德地图（填 Android 平台 Key 后启用），拖动地图不再误切页面。\n地图工具不再折叠：2D/3D 切换和人车同屏直接常驻左下角；重绘了这两组图标。\n人车同屏不再过度放大地图。\n账号登录新增手机号 + 短信验证码；底部导航新增「能耗」。\nMD5: b4b9b2ab13bf17a57f4d53fb5375a214",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v390/wuling-assistant-v390-beta.apk",
+      "file": "wuling-assistant-v390-beta.apk"
+    },
+    {
+      "vc": 380,
+      "vn": "4.74.99",
+      "tag": "v380",
+      "date": "2026-12-28",
+      "stable": false,
+      "desc": "桌面长按快捷方式新增「座椅通风」：与「座椅加热」并列，点击按 关 → 3档 → 2档 → 1档 → 关 切换。 MD5: 6e80071ec706e0e614b375dd4e495226",
+      "full": "桌面长按快捷方式新增「座椅通风」：与「座椅加热」并列，点击按 关 → 3档 → 2档 → 1档 → 关 切换。\nMD5: 6e80071ec706e0e614b375dd4e495226",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v380/wuling-assistant-v380-beta.apk",
+      "file": "wuling-assistant-v380-beta.apk"
+    },
+    {
+      "vc": 379,
+      "vn": "4.74.98",
+      "tag": "v379",
+      "date": "2026-12-27",
+      "stable": true,
+      "desc": "修复关闭座椅加热 / 通风后界面仍显示为开启的问题。 新增座椅加热 / 通风控制：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。 底部导航支…",
+      "full": "修复关闭座椅加热 / 通风后界面仍显示为开启的问题。\n新增座椅加热 / 通风控制：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。\n底部导航支持左右滑动切换；「车窗未关」提醒可点 ✕ 关闭。\nMD5: a9e9a74fffa8eb62e1f34846cac7dd60",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v379/wuling-assistant-v379.apk",
+      "file": "wuling-assistant-v379.apk"
+    },
+    {
+      "vc": 378,
+      "vn": "4.74.97",
+      "tag": "v378",
+      "date": "2026-12-27",
+      "stable": true,
+      "desc": "新增座椅加热 / 通风控制入口：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。 底部导航支持左右滑动切换并带回弹；「车窗未关」提醒可点 ✕…",
+      "full": "新增座椅加热 / 通风控制入口：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。\n底部导航支持左右滑动切换并带回弹；「车窗未关」提醒可点 ✕ 关闭。\n注意：座椅加热 / 通风尚未实测能否控制成功（此前接口返回网关超时），欢迎测试后反馈结果。\nMD5: 79a1954643da5e007afb5e8716769080",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v378/wuling-assistant-v378.apk",
+      "file": "wuling-assistant-v378.apk"
+    },
     {
       "vc": 369,
       "vn": "4.74.88",
@@ -155,72 +221,6 @@
       "full": "有预约时，首页快捷控制的「预约」按钮会变成蓝色并显示「已预约」，一眼能看出当前有没有设置过。",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v335/wuling-assistant-v335.apk",
       "file": "wuling-assistant-v335.apk"
-    },
-    {
-      "vc": 334,
-      "vn": "4.74.53",
-      "tag": "v334",
-      "date": "2026-11-23",
-      "stable": false,
-      "desc": "预约充电现在能正常设置了：可以选日期和开始时刻，设置后能直接看到当前预约（之前一直提示操作失败）。",
-      "full": "预约充电现在能正常设置了：可以选日期和开始时刻，设置后能直接看到当前预约（之前一直提示操作失败）。\n\n时间选择器换成上下滑动的滚轮，一次就能选完。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v334/wuling-assistant-v334-beta.apk",
-      "file": "wuling-assistant-v334-beta.apk"
-    },
-    {
-      "vc": 326,
-      "vn": "4.74.45",
-      "tag": "v326",
-      "date": "2026-11-21",
-      "stable": false,
-      "desc": "修复极简黑白主题下部分按钮和标签文字看不清的问题：位置页的「立即配置」、距离标签、首页提醒条上的按钮，以及设置里的开关。",
-      "full": "修复极简黑白主题下部分按钮和标签文字看不清的问题：位置页的「立即配置」、距离标签、首页提醒条上的按钮，以及设置里的开关。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v326/wuling-assistant-v326-beta.apk",
-      "file": "wuling-assistant-v326-beta.apk"
-    },
-    {
-      "vc": 324,
-      "vn": "4.74.43",
-      "tag": "v324",
-      "date": "2026-11-17",
-      "stable": true,
-      "desc": "修复部分车型（如宝骏云海）充电时功率一直显示 0.0kW 的问题。",
-      "full": "修复部分车型（如宝骏云海）充电时功率一直显示 0.0kW 的问题。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v324/wuling-assistant-v324.apk",
-      "file": "wuling-assistant-v324.apk"
-    },
-    {
-      "vc": 323,
-      "vn": "4.74.42",
-      "tag": "v323",
-      "date": "2026-11-17",
-      "stable": false,
-      "desc": "「意见反馈」支持查看处理进度与开发者回复，有新回复时会标出未读提醒。",
-      "full": "「意见反馈」支持查看处理进度与开发者回复，有新回复时会标出未读提醒。\n\n设置页调整：灵动岛设置移入「通知与权限」；默认主题改为星光蓝；\n「Ling 值签到」行尾新增自动签到开关。\n\nNFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提示原因，不再毫无反应。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v323/wuling-assistant-v323-beta.apk",
-      "file": "wuling-assistant-v323-beta.apk"
-    },
-    {
-      "vc": 316,
-      "vn": "4.74.35",
-      "tag": "v316",
-      "date": "2026-11-13",
-      "stable": false,
-      "desc": "「车辆状态」桌面小组件新增预估续航与百公里电耗，显示在总续航右侧；电量条改为绿色、油量条改为黄色。",
-      "full": "「车辆状态」桌面小组件新增预估续航与百公里电耗，显示在总续航右侧；电量条改为绿色、油量条改为黄色。\n\n「我的 → 账号与车控 → API Token」新增「复制」，可导出当前 Token，换机或排查问题不用重新登录。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v316/wuling-assistant-v316-beta.apk",
-      "file": "wuling-assistant-v316-beta.apk"
-    },
-    {
-      "vc": 310,
-      "vn": "4.74.29",
-      "tag": "v310",
-      "date": "2026-11-11",
-      "stable": true,
-      "desc": "「我的」页新增「Ling 值签到」，打开 App 自动完成当日签到，显示连续签到天数与今日金币。",
-      "full": "「我的」页新增「Ling 值签到」，打开 App 自动完成当日签到，显示连续签到天数与今日金币。\n\n反馈提交改为直连通道，提交后自动归档，不再受每月 250 条的限制；原通道保留作兜底。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v310/wuling-assistant-v310.apk",
-      "file": "wuling-assistant-v310.apk"
     }
   ]
 }
