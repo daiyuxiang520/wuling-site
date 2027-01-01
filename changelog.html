@@ -67,6 +67,68 @@
     <h2 id="android-changelog" style="margin:0 0 14px;font-size:22px">安卓版更新日志</h2>
     <div class="changelog">
 <!-- CHANGELOG:BEGIN 由 gen_releases.py 自动写入，请勿手改本段 -->
+      <article class="cl-item" id="v406">
+        <div class="cl-head">
+          <span class="cl-ver">v406 · 4.76.15</span>
+          <span class="tag beta">测试</span>
+          <span class="cl-date">2027-01-01</span>
+        </div>
+        <p class="cl-desc">新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数、充电记录与月报、可选电费估算；改进后台保活（不受 6 小时限制、掉线自动拉起），并修复上版蓝牙数字钥匙握手长度误判导致的连接失败。
+MD5: e9713e663463c49734833805e54913f9</p>
+      </article>
+      <article class="cl-item" id="v395">
+        <div class="cl-head">
+          <span class="cl-ver">v395 · 4.76.4</span>
+          <span class="tag beta">测试</span>
+          <span class="cl-date">2026-12-31</span>
+        </div>
+        <p class="cl-desc">安全与稳定性加固版：修复 NFC 标签被伪造触发的问题，碰卡控车需先解锁手机，启动授权需验证身份；修复部分页面卡顿、通知被覆盖与后台耗电问题，更新安装增加完整性校验。
+蓝牙数字钥匙与 NFC 新校验尚未真机实测，如遇无感解锁/碰卡异常请反馈。
+MD5: 3111ca6a51bcee09f488625b941952ab</p>
+      </article>
+      <article class="cl-item" id="v390">
+        <div class="cl-head">
+          <span class="cl-ver">v390 · 4.75.9</span>
+          <span class="tag beta">测试</span>
+          <span class="cl-date">2026-12-28</span>
+        </div>
+        <p class="cl-desc">位置页地图：新增原生高德地图（填 Android 平台 Key 后启用），拖动地图不再误切页面。
+地图工具不再折叠：2D/3D 切换和人车同屏直接常驻左下角；重绘了这两组图标。
+人车同屏不再过度放大地图。
+账号登录新增手机号 + 短信验证码；底部导航新增「能耗」。
+MD5: b4b9b2ab13bf17a57f4d53fb5375a214</p>
+      </article>
+      <article class="cl-item" id="v380">
+        <div class="cl-head">
+          <span class="cl-ver">v380 · 4.74.99</span>
+          <span class="tag beta">测试</span>
+          <span class="cl-date">2026-12-28</span>
+        </div>
+        <p class="cl-desc">桌面长按快捷方式新增「座椅通风」：与「座椅加热」并列，点击按 关 → 3档 → 2档 → 1档 → 关 切换。
+MD5: 6e80071ec706e0e614b375dd4e495226</p>
+      </article>
+      <article class="cl-item" id="v379">
+        <div class="cl-head">
+          <span class="cl-ver">v379 · 4.74.98</span>
+          <span class="tag stable">正式</span>
+          <span class="cl-date">2026-12-27</span>
+        </div>
+        <p class="cl-desc">修复关闭座椅加热 / 通风后界面仍显示为开启的问题。
+新增座椅加热 / 通风控制：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。
+底部导航支持左右滑动切换；「车窗未关」提醒可点 ✕ 关闭。
+MD5: a9e9a74fffa8eb62e1f34846cac7dd60</p>
+      </article>
+      <article class="cl-item" id="v378">
+        <div class="cl-head">
+          <span class="cl-ver">v378 · 4.74.97</span>
+          <span class="tag stable">正式</span>
+          <span class="cl-date">2026-12-27</span>
+        </div>
+        <p class="cl-desc">新增座椅加热 / 通风控制入口：空调面板、首页快捷控制和桌面长按快捷方式都能切换档位（关 → 3档 → 2档 → 1档 → 关）。
+底部导航支持左右滑动切换并带回弹；「车窗未关」提醒可点 ✕ 关闭。
+注意：座椅加热 / 通风尚未实测能否控制成功（此前接口返回网关超时），欢迎测试后反馈结果。
+MD5: 79a1954643da5e007afb5e8716769080</p>
+      </article>
       <article class="cl-item" id="v369">
         <div class="cl-head">
           <span class="cl-ver">v369 · 4.74.88</span>
@@ -215,65 +277,6 @@ MD5: 792bb7b78a94f6e8e162d5fb0c937258</p>
           <span class="cl-date">2026-11-23</span>
         </div>
         <p class="cl-desc">有预约时，首页快捷控制的「预约」按钮会变成蓝色并显示「已预约」，一眼能看出当前有没有设置过。</p>
-      </article>
-      <article class="cl-item" id="v334">
-        <div class="cl-head">
-          <span class="cl-ver">v334 · 4.74.53</span>
-          <span class="tag beta">测试</span>
-          <span class="cl-date">2026-11-23</span>
-        </div>
-        <p class="cl-desc">预约充电现在能正常设置了：可以选日期和开始时刻，设置后能直接看到当前预约（之前一直提示操作失败）。
-
-时间选择器换成上下滑动的滚轮，一次就能选完。</p>
-      </article>
-      <article class="cl-item" id="v326">
-        <div class="cl-head">
-          <span class="cl-ver">v326 · 4.74.45</span>
-          <span class="tag beta">测试</span>
-          <span class="cl-date">2026-11-21</span>
-        </div>
-        <p class="cl-desc">修复极简黑白主题下部分按钮和标签文字看不清的问题：位置页的「立即配置」、距离标签、首页提醒条上的按钮，以及设置里的开关。</p>
-      </article>
-      <article class="cl-item" id="v324">
-        <div class="cl-head">
-          <span class="cl-ver">v324 · 4.74.43</span>
-          <span class="tag stable">正式</span>
-          <span class="cl-date">2026-11-17</span>
-        </div>
-        <p class="cl-desc">修复部分车型（如宝骏云海）充电时功率一直显示 0.0kW 的问题。</p>
-      </article>
-      <article class="cl-item" id="v323">
-        <div class="cl-head">
-          <span class="cl-ver">v323 · 4.74.42</span>
-          <span class="tag beta">测试</span>
-          <span class="cl-date">2026-11-17</span>
-        </div>
-        <p class="cl-desc">「意见反馈」支持查看处理进度与开发者回复，有新回复时会标出未读提醒。
-
-设置页调整：灵动岛设置移入「通知与权限」；默认主题改为星光蓝；
-「Ling 值签到」行尾新增自动签到开关。
-
-NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提示原因，不再毫无反应。</p>
-      </article>
-      <article class="cl-item" id="v316">
-        <div class="cl-head">
-          <span class="cl-ver">v316 · 4.74.35</span>
-          <span class="tag beta">测试</span>
-          <span class="cl-date">2026-11-13</span>
-        </div>
-        <p class="cl-desc">「车辆状态」桌面小组件新增预估续航与百公里电耗，显示在总续航右侧；电量条改为绿色、油量条改为黄色。
-
-「我的 → 账号与车控 → API Token」新增「复制」，可导出当前 Token，换机或排查问题不用重新登录。</p>
-      </article>
-      <article class="cl-item" id="v310">
-        <div class="cl-head">
-          <span class="cl-ver">v310 · 4.74.29</span>
-          <span class="tag stable">正式</span>
-          <span class="cl-date">2026-11-11</span>
-        </div>
-        <p class="cl-desc">「我的」页新增「Ling 值签到」，打开 App 自动完成当日签到，显示连续签到天数与今日金币。
-
-反馈提交改为直连通道，提交后自动归档，不再受每月 250 条的限制；原通道保留作兜底。</p>
       </article>
 <!-- CHANGELOG:END -->
     </div>
@@ -487,7 +490,7 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
   </div>
 </footer>
 <script src="site.js" defer></script>
-<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js" defer></script>
+<script charset="UTF-8" id="LA_COLLECT" src="https://sdk.51.la/js-sdk-pro.min.js" defer></script>
 <script>window.addEventListener('DOMContentLoaded',function(){ if(window.LA) LA.init({id:"3RTAtPly8eSUbimp",ck:"3RTAtPly8eSUbimp",autoTrack:true,hashMode:true}); });</script>
 </body>
 </html>

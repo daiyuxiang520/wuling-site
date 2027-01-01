@@ -3,9 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="robots" content="index, follow, max-snippet:-1">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="五菱车控外观与布局皮肤格式说明文档（扩展技术说明）">
+<link rel="canonical" href="https://wulingchekong.ccwu.cc/skin-api.html">
+<meta property="og:title" content="五菱车控 · 皮肤格式说明">
+<meta property="og:description" content="外观与布局皮肤格式说明文档">
 <meta name="theme-color" content="#05070d">
-<title>外观与布局 · 皮肤格式说明</title>
+<title>外观与布局 · 皮肤格式说明（五菱车控）</title>
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
 <style>
   :root{
@@ -103,9 +108,18 @@
   .ok{color:var(--ok)} .warn{color:var(--warn)}
   footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
   footer a{color:var(--muted)}
+
+  html[data-theme="light"]{
+      --bg:#f7f9fc; --bg-2:#eef3f9;
+      --surface:rgba(255,255,255,.9); --surface-2:#ffffff;
+      --line:#e2e9f1; --line-strong:#cdd9e6;
+      --ink:#0d1826; --ink-2:#3c4f66; --muted:#6b7f96;
+      --accent:#0891b2; --accent-2:#0284c7; --accent-ink:#ffffff;
+      --ok:#059669; --warn:#b45309;
+    }
 </style>
 </head>
-<body>
+<body><div style="max-width:1080px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px"><div style="display:flex;gap:16px"><a href="/" style="font-weight:600">← 返回首页</a><a href="faq.html">常见问题</a><a href="privacy.html">隐私说明</a></div><button id="themeBtn" type="button" style="padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer">切换深浅色</button></div>
 <div class="wrap">
 
 <header>
@@ -113,7 +127,7 @@
   <h1>皮肤格式说明</h1>
   <p class="lede">一份皮肤就是一个 <code>.json</code> 文件，只描述颜色、圆角与玻璃厚薄 —— 不改布局、不改功能、不执行任何代码。</p>
   <div class="note">
-    本页只从 App 内的「外观与布局」进入，官网首页没有入口。<br>
+    本页为「外观与布局」的扩展格式说明文档，可从页面顶部「返回首页」回到下载页。<br>
     内容随版本更新，以 App 内的「保存模板」为准；窄屏上表格可左右滑动。
   </div>
 </header>
@@ -244,7 +258,7 @@
   <li><strong><code>onPrimary</code> 对 <code>primary</code></strong>：最低 <strong>3:1</strong>，建议 <strong>4.5:1</strong>。这是最容易被忽略的一对 —— 主色按钮上的字糊了，整个界面就显得廉价。</li>
   <li><strong><code>cardBg</code> 与 <code>pageBg</code> 只差一点点</strong>（亮度差 3%~8%）。差太多会变成「一块块补丁」，差太少卡片边界只能靠描边撑住。</li>
   <li><strong><code>primary</code> 别太刺</strong>。它会被大面积使用（底部距离胶囊、按钮），高明度高饱和的纯色在浅色底上会非常扎眼。</li>
-  <li><strong>只用一個强调色</strong>。多色强调会让「哪个是主操作」失去答案。</li>
+  <li><strong>只用一个强调色</strong>。多色强调会让「哪个是主操作」失去答案。</li>
 </ol>
 
 <h3>两套示例的实测值</h3>
@@ -393,7 +407,7 @@
 </div>
 
 <footer>
-  <p>五菱车控 · 外观与布局 · 本页不参与站点导航与搜索收录</p>
+  <p>五菱车控 · 外观与布局 · 扩展技术说明文档（已设 noindex，不参与搜索引擎收录）</p>
 </footer>
 
 </div>
@@ -426,6 +440,18 @@
         fallbackCopy(text); done();
       }
     });
+  });
+})();
+</script>
+<script>
+(function(){
+  var root=document.documentElement, btn=document.getElementById('themeBtn');
+  try{ var s=localStorage.getItem('wc-theme'); if(s==='light'||s==='dark') root.setAttribute('data-theme',s); }catch(e){}
+  if(btn) btn.addEventListener('click', function(){
+    var dark = root.getAttribute('data-theme')==='dark' || (!root.getAttribute('data-theme') && !matchMedia('(prefers-color-scheme: light)').matches);
+    var next = dark ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try{ localStorage.setItem('wc-theme', next); }catch(e){}
   });
 })();
 </script>

@@ -1,0 +1,16 @@
+/*
+  X-Frame-Options: DENY
+  Content-Security-Policy: frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/update.json
+  Cache-Control: no-store
+/update-beta.json
+  Cache-Control: no-store
+/ios-update.json
+  Cache-Control: no-store
+/releases-v2.json
+  Cache-Control: no-store

@@ -91,7 +91,7 @@
       "name": "App 耗电吗？会在后台一直跑吗？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "前台每 30 秒刷新一次，退到后台自动降频到 5 分钟一次；不使用蓝牙无感或 MQTT 实时推送时不会常驻后台。"
+        "text": "安卓版前台每 30 秒刷新一次，退到后台自动降频到 5 分钟一次（具体以后台策略为准）；iOS 受系统后台限制，主要在前台轮询与系统触发的后台刷新时更新，不支持常驻后台轮询。"
       }
     },
     {
@@ -213,7 +213,7 @@
       <div class="qa">
         <details>
           <summary>App 耗电吗？会在后台一直跑吗？</summary>
-          <div class="a">前台每 30 秒刷新一次，退到后台自动降频到 5 分钟一次；不使用蓝牙无感或 MQTT 实时推送时不会常驻后台。</div>
+          <div class="a">安卓版前台每 30 秒刷新一次，退到后台自动降频到 5 分钟一次（具体以后台策略为准）；iOS 受系统后台限制，主要在前台轮询与系统触发的后台刷新时更新，不支持常驻后台轮询。</div>
         </details>
       </div>
       <div class="qa">
@@ -255,7 +255,7 @@
       <div>
         <a class="foot-brand" href="/"><img class="logo" src="icon-mark.png" width="24" height="24" alt="五菱车控 APP 图标" decoding="async"><span>五菱车控 · 车辆远程助手</span></a>
         <p class="disclaim">
-          第三方安卓客户端，免费、无广告。安装包公布完整 SHA-256 与签名证书指纹，可自行校验。<br>
+          第三方车控客户端（Android / iOS），免费、无广告。安装包公布完整 SHA-256 与签名证书指纹，可自行校验。<br>
           本页面与上汽通用五菱汽车股份有限公司无关联，相关商标归其各自权利人所有。
         </p>
       </div>
@@ -273,7 +273,7 @@
   </div>
 </footer>
 <script src="site.js" defer></script>
-<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js" defer></script>
+<script charset="UTF-8" id="LA_COLLECT" src="https://sdk.51.la/js-sdk-pro.min.js" defer></script>
 <script>window.addEventListener('DOMContentLoaded',function(){ if(window.LA) LA.init({id:"3RTAtPly8eSUbimp",ck:"3RTAtPly8eSUbimp",autoTrack:true,hashMode:true}); });</script>
 </body>
 </html>

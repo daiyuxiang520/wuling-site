@@ -1,19 +1,22 @@
-# 五菱车控 · 官网
+# 五菱车控官网（wuling-site）
 
-静态官网（单页落地页），部署于 GitHub Pages，自定义域名 `wulingchekong.ccwu.cc`。
+公开静态站点仓库，通过 Cloudflare Worker（`wuling-router`）分发到 https://wulingchekong.ccwu.cc/ 。
 
-## 文件
-- `index.html` — 落地页（Hero / 功能 / 界面预览 / 下载 / 安装指引 / FAQ / 更新日志）
-- `update.json` — 版本与更新说明，供页面**同源**动态填充版本号、下载链接、更新日志、MD5
-- `og-image.png` — 社交分享预览图（1200×630）
-- `gen_og.py` — 生成 `og-image.png` 的脚本；发版后如需刷新图上的版本号，改 `btxt` 后重跑 `python3 gen_og.py`
-- `worker.js` — Cloudflare Worker 分流脚本（国内回源雨云 S3，海外走 jsDelivr / GitHub raw）
-- `preview-*.html` — 三套主题的静态预览
-- `CNAME` — GitHub Pages 自定义域名
-- `icon.png` — App 图标
-- `.nojekyll` — 关闭 Jekyll 处理，原样发布静态文件
+## 目录说明
 
-## 更新网站内容
-1. 修改 `index.html` / `update.json`（版本号、更新日志、`apkUrl`）；
-2. 推送到 `main` 分支（GitHub Pages 与 jsDelivr 自动生效）；
-3. 国内访客经 Cloudflare Worker 回源雨云 S3，需**同步上传 `wuling-site/` 目录到 S3**（`cn-nb2.rains3.com/dump/wuling-site`）。
+- `index.html` / `ios.html`：安卓与 iOS 下载页（动态读取同源 `update.json` / `update-beta.json` / `ios-update.json`）。
+- `cars.html` / `install.html` / `faq.html` / `changelog.html` / `privacy.html`：说明与隐私页面。
+- `skin-api.html`：外观皮肤格式扩展说明（`noindex`，不收录于 sitemap）。
+- `site-v5.css` / `site.js`：主样式与公共脚本。
+- `worker.js`：Cloudflare Worker 路由源码副本（实际生效版本通过 Cloudflare API 部署）。
+- `_headers`：静态托管（Pages）兜底安全响应头。
+
+## 分发源
+
+- 安卓 APK：`gitee.com/daiyuxiang520/geren-update` Releases 主源，GitHub `wuling-site` Release 备用源。
+- iOS IPA：未签名原包，需自签安装；清单见 `ios-update.json`。
+
+## 安全说明
+
+- 下载链接仅允许 `https://gitee.com/daiyuxiang520/` 与 `https://github.com/daiyuxiang520/` 前缀。
+- 下载页不加载第三方 51.la 统计脚本；全站经 Cloudflare 代理并配置防点击劫持响应头。
