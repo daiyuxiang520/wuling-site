@@ -1,10 +1,10 @@
 {
-  "versionCode": 395,
-  "versionName": "4.76.4",
-  "updateLog": "安全与稳定性加固版：修复 NFC 标签被伪造触发的问题，碰卡控车需先解锁手机，启动授权需验证身份；修复部分页面卡顿、通知被覆盖与后台耗电问题，更新安装增加完整性校验。\n蓝牙数字钥匙与 NFC 新校验尚未真机实测，如遇无感解锁/碰卡异常请反馈。\nMD5: 3111ca6a51bcee09f488625b941952ab",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v395/wuling-assistant-v395-beta.apk",
+  "versionCode": 406,
+  "versionName": "4.76.15",
+  "updateLog": "新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数、充电记录与月报、可选电费估算；改进后台保活（不受 6 小时限制、掉线自动拉起），并修复上版蓝牙数字钥匙握手长度误判导致的连接失败。\nMD5: e9713e663463c49734833805e54913f9",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v406/wuling-assistant-v406-beta.apk",
   "forceUpdate": false,
-  "md5": "3111ca6a51bcee09f488625b941952ab",
-  "sha256": "55d8bca0a9a14d8eef06a111d92af5767807acbf87a3a1beca0e8badd26b0713",
-  "sizeBytes": 15945137
+  "md5": "e9713e663463c49734833805e54913f9",
+  "sha256": "39fa30bf7b4f72cf861263a392707c66e2577321bc8de3ba200493c5dbaac9a1",
+  "sizeBytes": 15984061
 }
