@@ -1,10 +1,11 @@
 {
   "versionCode": 406,
   "versionName": "4.76.15",
-  "updateLog": "新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数、充电记录与月报、可选电费估算；改进后台保活（不受 6 小时限制、掉线自动拉起），并修复上版蓝牙数字钥匙握手长度误判导致的连接失败。\nMD5: e9713e663463c49734833805e54913f9",
-  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v406/wuling-assistant-v406-beta.apk",
+  "updateLog": "新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数估算、充电记录与近 6 月月报、可选电费估算；改进后台保活（不受 6 小时限制、掉线自动拉起），并增强蓝牙数字钥匙握手兼容性。\nMD5: e9713e663463c49734833805e54913f9",
+  "apkUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v406/wuling-assistant-v406.apk",
   "forceUpdate": false,
   "md5": "e9713e663463c49734833805e54913f9",
   "sha256": "39fa30bf7b4f72cf861263a392707c66e2577321bc8de3ba200493c5dbaac9a1",
-  "sizeBytes": 15984061
+  "sizeBytes": 15984061,
+  "date": "2027-01-01"
 }
