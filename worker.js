@@ -117,11 +117,11 @@ export default {
       return out;
     }
 
-    // ---- ② 静态资源：边缘缓存 30 天 ----
+    // ---- ② 静态资源：边缘缓存 30 天（主源统一走 raw，避免 jsDelivr @main 分支长缓存导致旧文件） ----
     if (isStatic(pathname)) {
       let r;
       try {
-        r = await fetch((isCN ? CN : OV) + pUpstream, { ...o, cf: { cacheTtl: STATIC_TTL, cacheEverything: true } });
+        r = await fetch(CN + pUpstream, { ...o, cf: { cacheTtl: STATIC_TTL, cacheEverything: true } });
         if (!r.ok) r = await fetch(OS2 + pUpstream, o);
       } catch (e) {
         r = await fetch(OS2 + pUpstream, o);
@@ -131,10 +131,10 @@ export default {
       return out;
     }
 
-    // ---- ③ HTML / 其他：边缘缓存 60 秒，浏览器每次重新验证 ----
+    // ---- ③ HTML / CSS / JS：边缘缓存 60 秒，主源统一回源 raw（不用 jsDelivr @main，其分支缓存 s-maxage 长达 12h） ----
     let r;
     try {
-      r = await fetch((isCN ? CN : OV) + pUpstream, { ...o, cf: { cacheTtl: HTML_TTL, cacheEverything: true } });
+      r = await fetch(CN + pUpstream, { ...o, cf: { cacheTtl: HTML_TTL, cacheEverything: true } });
       if (!r.ok) r = await fetch(OS2 + pUpstream, { ...o, cf: { cacheTtl: HTML_TTL, cacheEverything: true } });
     } catch (e) {
       r = await fetch(OS2 + pUpstream, o);
