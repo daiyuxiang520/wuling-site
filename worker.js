@@ -139,6 +139,17 @@ export default {
     } catch (e) {
       r = await fetch(OS2 + pUpstream, o);
     }
+    // 源站 404（含兜底源也未找到）：返回站点自定义 404.html，状态码仍保持 404
+    if (!r || r.status === 404) {
+      try {
+        const r404 = await fetch(CN + "/404.html", { ...o, cf: { cacheTtl: HTML_TTL, cacheEverything: true } });
+        if (r404.ok) {
+          const out404 = fix(r404, "/404.html");
+          out404.headers.set("cache-control", "no-store");
+          return new Response(out404.body, { status: 404, headers: out404.headers });
+        }
+      } catch (e) { /* 回退原始响应 */ }
+    }
     const out = fix(r, pathname);
     out.headers.set("cache-control", "public, max-age=0, s-maxage=" + HTML_TTL + ", must-revalidate");
     return out;
