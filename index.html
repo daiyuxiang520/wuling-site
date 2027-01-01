@@ -871,7 +871,12 @@ var tableRenderHook = null;
       });
       channelEntries.forEach(function(ce){
         var idx = out.findIndex(function(x){ return x.vc === ce.vc; });
-        if (idx >= 0) out.splice(idx, 1);
+        if (idx >= 0) {
+          /* 正式版发布会把测试清单一并推到同一版本号；同 vc 同时出现时保留「正式」标签，
+             避免正式版在版本表里被覆盖显示成「测试」。 */
+          if (out[idx].stable && !ce.stable) ce = Object.assign({}, ce, { stable: true });
+          out.splice(idx, 1);
+        }
         out.push(ce);
       });
       out.sort(function(a, b){ return b.vc - a.vc; });
