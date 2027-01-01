@@ -286,6 +286,26 @@ NFC 绑定：贴到不支持的卡（门禁卡/公交卡常见）时会明确提
     <p style="margin:0 0 14px;font-size:13px;color:var(--muted)">iOS 自用版为未签名 IPA，按发布时间倒序排列；下载、校验值与安装步骤见 <a href="ios.html" style="color:var(--accent)">iOS 版说明页</a>。</p>
     <div class="changelog">
 <!-- IOS_CHANGELOG:BEGIN -->
+      <article class="cl-item" id="ios-v1.6.16">
+        <div class="cl-head">
+          <span class="cl-ver">v1.6.16 · build 34</span>
+          <span class="tag stable">iOS 自用</span>
+          <span class="cl-date">2027-01-01</span>
+        </div>
+        <p class="cl-desc"><b>iOS 1.6.16（build 34）累计更新（自 1.6.5）</b>
+• 座椅加热 / 通风：空调面板新增座椅加热与通风控制（无座椅硬件车型自动隐藏入口）
+• 充电：电池信息弹层新增电池度数估算（剩余电量 ÷ SOC，多采样取中位数，标「约」）与充电记录——本次充电进度、本地自动记录每次充电（起止 SOC / 电量 / 时长 / 平均与峰值功率）、近 6 个月官方月报、可选电价估算电费
+• 后台刷新与提醒：新增系统后台刷新；首页与小组件显示上次更新时间并提示数据过期；本地通知（充电完成 / 未锁车 / 车窗未关），车窗提醒可单独关闭
+• 登录：新增短信验证码登录（密码登录照旧）
+• 停车记录：位置页自动记录停车位置（静止约 10 分钟确认、离开后封存），支持「记住这里」、收藏、备注、地图导航、删除与清空；地图上显示停车点
+• 快捷指令 / Siri：锁车、解锁、开空调、关空调、寻车、查车况、座椅加热 / 通风、关闭车窗、打开后备箱；长按桌面图标可直接「锁车 / 开空调 / 寻车」
+• 小组件：新增大号与锁屏三种尺寸（锁屏电量环 / 矩形 / 单行）；小号锁图标与中号状态徽章可点击直接锁车、解锁（iOS 17+）
+• 首页新增车窗未关横幅：显示开启的车窗位置，可一键关窗（遵循操作确认设置），也可本次关闭
+• 细节：座椅指令后 45 秒内保留本地状态，避免轮询把刚操作的结果覆盖回去；网关超时类错误给出可读提示
+
+说明：iOS 版为未签名 IPA，需自行签名（自签工具 / 开发者证书）后安装；标准版含小组件与实时活动，兼容版不含扩展组件。
+<span style="display:block;margin-top:6px;font-size:12px;color:var(--muted)">MD5: 2a9e2efd215b899f55aee04c184f08c1</span></p>
+      </article>
       <article class="cl-item" id="ios-v1.6.5">
         <div class="cl-head">
           <span class="cl-ver">v1.6.5 · build 23</span>
