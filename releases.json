@@ -1,15 +1,26 @@
 {
-  "generatedAt": "2027-01-01T18:16:58+08:00",
+  "generatedAt": "2027-01-02T20:53:36+08:00",
   "source": "gitee-release",
   "releases": [
+    {
+      "vc": 408,
+      "vn": "4.76.17",
+      "tag": "v408",
+      "date": "2027-01-02",
+      "stable": false,
+      "desc": "车辆详情桌面小组件新增四轮胎压显示（右上 2×2，低于 2.0 bar 标红）；修正详情页与电池弹层的温度标签：电机温度与逆变器温度显示对调问题，不再把电机温度标成 OBC 温度。 MD5:…",
+      "full": "车辆详情桌面小组件新增四轮胎压显示（右上 2×2，低于 2.0 bar 标红）；修正详情页与电池弹层的温度标签：电机温度与逆变器温度显示对调问题，不再把电机温度标成 OBC 温度。\nMD5: 9ee0842ce4cf365d3c7eb99f6bed93dc",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v408/wuling-assistant-v408-beta.apk",
+      "file": "wuling-assistant-v408-beta.apk"
+    },
     {
       "vc": 406,
       "vn": "4.76.15",
       "tag": "v406",
       "date": "2027-01-01",
       "stable": true,
-      "desc": "新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数、充电记录与月报、可选电费估算；改进后台保活（不受 6 小时限制、掉线自动拉起…",
-      "full": "新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数、充电记录与月报、可选电费估算；改进后台保活（不受 6 小时限制、掉线自动拉起），并修复上版蓝牙数字钥匙握手长度误判导致的连接失败。\nMD5: e9713e663463c49734833805e54913f9",
+      "desc": "新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数估算、充电记录与近 6 月月报、可选电费估算；改进后台保活（不受 6 小时限制…",
+      "full": "新增「车辆详情」桌面小组件（4×3）：显示续航、电量/油量、车门状态、能量/行驶/车况与地址；充电弹层新增电池度数估算、充电记录与近 6 月月报、可选电费估算；改进后台保活（不受 6 小时限制、掉线自动拉起），并增强蓝牙数字钥匙握手兼容性。\nMD5: e9713e663463c49734833805e54913f9",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v406/wuling-assistant-v406.apk",
       "file": "wuling-assistant-v406.apk"
     },
@@ -210,17 +221,6 @@
       "full": "修复部分车型进 App 后看不到车辆信息的问题（提示 NumberFormatException: empty String）。服务端某个数值字段为空时，不再影响整份车况数据。",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v336/wuling-assistant-v336-beta.apk",
       "file": "wuling-assistant-v336-beta.apk"
-    },
-    {
-      "vc": 335,
-      "vn": "4.74.54",
-      "tag": "v335",
-      "date": "2026-11-23",
-      "stable": true,
-      "desc": "有预约时，首页快捷控制的「预约」按钮会变成蓝色并显示「已预约」，一眼能看出当前有没有设置过。",
-      "full": "有预约时，首页快捷控制的「预约」按钮会变成蓝色并显示「已预约」，一眼能看出当前有没有设置过。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v335/wuling-assistant-v335.apk",
-      "file": "wuling-assistant-v335.apk"
     }
   ]
 }
