@@ -2,6 +2,18 @@
   "updatedAt": "2027-01-02",
   "releases": [
     {
+      "version": "1.6.19",
+      "build": 37,
+      "date": "2027-01-02",
+      "title": "iOS 1.6.19（build 37）更新",
+      "notes": "iOS 1.6.19（build 37）更新：\n\n• 修正车辆详情页与电池信息弹层的温度标签：原先把电机温度与逆变器温度显示对调且误标为 OBC 温度，现统一显示为「电机温度」与「逆变器温度」",
+      "size": 2092369,
+      "md5": "b708774bef8975a250372d00b8be70bd",
+      "sha256": "cd35a2c23dc2494666f1806988d74d1fc04e8734ee2ea00cf4cb5170d6144d8f",
+      "ipaUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/ios-v1.6.19/wuling-ios-v1.6.19-unsigned.ipa",
+      "compatUrl": "https://gitee.com/daiyuxiang520/geren-update/releases/download/ios-v1.6.19/wuling-ios-v1.6.19-compat-unsigned.ipa"
+    },
+    {
       "version": "1.6.18",
       "build": 36,
       "date": "2027-01-02",
