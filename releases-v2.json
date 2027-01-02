@@ -1,7 +1,18 @@
 {
-  "generatedAt": "2027-01-02T14:14:53+08:00",
+  "generatedAt": "2027-01-02T20:52:56+08:00",
   "source": "gitee-release",
   "releases": [
+    {
+      "vc": 408,
+      "vn": "4.76.17",
+      "tag": "v408",
+      "date": "2027-01-02",
+      "stable": false,
+      "desc": "车辆详情桌面小组件新增四轮胎压显示（右上 2×2，低于 2.0 bar 标红）；修正详情页与电池弹层的温度标签：电机温度与逆变器温度显示对调问题，不再把电机温度标成 OBC 温度。 MD5:…",
+      "full": "车辆详情桌面小组件新增四轮胎压显示（右上 2×2，低于 2.0 bar 标红）；修正详情页与电池弹层的温度标签：电机温度与逆变器温度显示对调问题，不再把电机温度标成 OBC 温度。\nMD5: 9ee0842ce4cf365d3c7eb99f6bed93dc",
+      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v408/wuling-assistant-v408-beta.apk",
+      "file": "wuling-assistant-v408-beta.apk"
+    },
     {
       "vc": 406,
       "vn": "4.76.15",
@@ -210,17 +221,6 @@
       "full": "修复部分车型进 App 后看不到车辆信息的问题（提示 NumberFormatException: empty String）。服务端某个数值字段为空时，不再影响整份车况数据。",
       "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v336/wuling-assistant-v336-beta.apk",
       "file": "wuling-assistant-v336-beta.apk"
-    },
-    {
-      "vc": 335,
-      "vn": "4.74.54",
-      "tag": "v335",
-      "date": "2026-11-23",
-      "stable": true,
-      "desc": "有预约时，首页快捷控制的「预约」按钮会变成蓝色并显示「已预约」，一眼能看出当前有没有设置过。",
-      "full": "有预约时，首页快捷控制的「预约」按钮会变成蓝色并显示「已预约」，一眼能看出当前有没有设置过。",
-      "url": "https://gitee.com/daiyuxiang520/geren-update/releases/download/v335/wuling-assistant-v335.apk",
-      "file": "wuling-assistant-v335.apk"
     }
   ]
 }
