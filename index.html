@@ -83,7 +83,7 @@
 <link rel="stylesheet" href="site-v5.css">
 </head>
 <body id="top">
-<a href="#mainContent" class="skip-link" style="position:absolute;left:-9999px;top:0;z-index:999;background:#111;color:#fff;padding:8px 14px;border-radius:8px">跳至正文</a>
+<a href="#mainContent" class="skip-link">跳至正文</a>
 
 <!-- ===== 顶栏 ===== -->
 <header class="nav">
@@ -103,10 +103,10 @@
       <a href="changelog.html">更新日志</a>
       <a href="privacy.html">隐私</a>
     </nav>
-    <button class="theme-btn" id="themeBtn" aria-label="切换深浅色" title="切换深浅色">
-      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="切换深浅色" title="切换深浅色">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
     </button>
-    <button class="menu-btn" id="menuBtn" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
       <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
   </div>
@@ -116,28 +116,27 @@
 <!-- ===== 首屏 ===== -->
 <section class="hero">
   <div class="wrap hero-grid">
-    <div>
-      <div class="eyebrow"><i></i>第三方客户端 · 非官方 · 安卓 / iOS</div>
+    <div class="hero-copy">
+      <div class="eyebrow">第三方远程车控 · 非官方 · Android / iOS</div>
       <h1>把整台车<br>装进<em>手机</em>里</h1>
       <p class="lede">
-        五菱 / 宝骏 远程车控客户端，安卓 APK 与 iPhone iOS 自用版。车门车窗、空调、充电、能耗、找车，
+        五菱 / 宝骏 第三方远程车控客户端，提供安卓 APK 与 iPhone 自用版。车门车窗、空调、充电、能耗、找车，
         一个 App 全管。<b>免费、无广告，凭据只存在你手机里。</b>
       </p>
 
       <div class="facts">
-        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>免费无广告</span>
-        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>凭据本机加密</span>
-        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>不经过第三方服务器</span>
-        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Android 8.0+</span>
-        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>iPhone iOS 17+ 自用版</span>
+        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>免费无广告</span>
+        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>凭据本机保存</span>
+        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>直连官方接口</span>
+        <span class="fact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg>Android 8.0+ / iOS 17+</span>
       </div>
 
       <div class="cta-row">
         <a class="btn btn-primary" id="heroDl" href="https://gitee.com/daiyuxiang520/geren-update/releases/download/v406/wuling-assistant-v406.apk" rel="nofollow">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5"/><path d="M4.5 19.5h15"/></svg>
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5"/><path d="M4.5 19.5h15"/></svg>
           <span class="btn-main" id="heroDlText">下载 APK · v406<small id="heroDlSub">15.24 MiB · Gitee 直链，国内最快</small></span>
         </a>
-        <a class="btn btn-ghost" href="ios.html">iOS 版下载 / 安装 →</a>
+        <a class="btn btn-ghost" href="ios.html">iOS 自用版说明 →</a>
       </div>
 
       <p class="dl-note">
@@ -156,6 +155,59 @@
         <span class="alt-note">同一安装包，SHA-256 相同</span>
       </p>
     </div>
+
+    <aside class="release-card" aria-label="双端最新发布概览">
+      <div class="rc-head">
+        <span class="rc-title">最新发布 · 双端同步</span>
+        <span class="rc-status">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+          SHA-256 可校验
+        </span>
+      </div>
+      <div class="rc-body">
+        <div class="rc-item">
+          <div class="rc-row-top">
+            <div class="rc-plat">
+              <span class="rc-plat-ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="3" width="12" height="18" rx="2.5"/><path d="M10 17h4"/></svg>
+              </span>
+              <div>
+                <div class="rc-plat-name">Android 正式版</div>
+                <div class="rc-plat-sub" id="rcAndroidSub">15.24 MiB · 固定证书签名</div>
+              </div>
+            </div>
+            <span class="rc-ver mono" id="rcAndroidVer">v406 · 4.76.15</span>
+          </div>
+          <div class="rc-actions">
+            <a class="btn btn-primary btn-sm" id="rcAndroidDl" href="https://gitee.com/daiyuxiang520/geren-update/releases/download/v406/wuling-assistant-v406.apk" rel="nofollow">下载 APK</a>
+            <a class="btn btn-ghost btn-sm" href="#verify">核对哈希</a>
+          </div>
+        </div>
+
+        <div class="rc-item">
+          <div class="rc-row-top">
+            <div class="rc-plat">
+              <span class="rc-plat-ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.74-1.78-3.33-1.8-1.42-.14-2.77.83-3.49.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.28-1.6 2.77-.41 6.86 1.15 9.11.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.23-.02 2.01-1.12 2.77-2.22.87-1.28 1.23-2.51 1.25-2.58-.03-.01-2.4-.92-2.38-3.65zM14.05 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.38-.59.68-1.1 1.77-.96 2.81 1.02.08 2.06-.52 2.69-1.29z"/></svg>
+              </span>
+              <div>
+                <div class="rc-plat-name">iOS 自用版</div>
+                <div class="rc-plat-sub" id="rcIosSub">1.95 MiB · 未签名 IPA 需自签</div>
+              </div>
+            </div>
+            <span class="rc-ver mono" id="rcIosVer">v1.6.16 · b34</span>
+          </div>
+          <div class="rc-actions">
+            <a class="btn btn-ghost btn-sm ios-dl" href="https://gitee.com/daiyuxiang520/geren-update/releases/download/ios-v1.6.16/wuling-ios-v1.6.16-unsigned.ipa" rel="nofollow">下载 IPA</a>
+            <a class="btn btn-ghost btn-sm" href="ios.html">安装与校验</a>
+          </div>
+        </div>
+      </div>
+      <div class="rc-foot">
+        <span>含灵动岛、小组件与能耗看板</span>
+        <a href="#versions">版本历史 →</a>
+      </div>
+    </aside>
   </div>
 </section>
 
@@ -228,7 +280,7 @@
 </section>
 
 <!-- ===== iOS 版 ===== -->
-<section id="ios">
+<section id="ios" class="sec-alt">
   <div class="wrap">
     <div class="ios-strip">
       <div>
@@ -245,7 +297,7 @@
           <span class="ios-fact">未签名 IPA · 需自签</span>
           <span class="ios-fact">iOS 17.0+</span>
         </div>
-        <p class="ios-meta">SHA-256 <code id="iosFactSha" style="font-size:11px;word-break:break-all">fb992ec8428521d854042d4331650293be5324875cc8ea8be33d9edb15a8bdbe</code></p>
+        <p class="ios-meta">SHA-256 <code id="iosFactSha">fb992ec8428521d854042d4331650293be5324875cc8ea8be33d9edb15a8bdbe</code> <button type="button" class="copy" id="iosFactShaCopy" data-copy="fb992ec8428521d854042d4331650293be5324875cc8ea8be33d9edb15a8bdbe">复制</button></p>
         <p class="ios-meta">MD5 <code id="iosFactMd5">2a9e2efd215b899f55aee04c184f08c1</code> · <a href="ios.html" style="color:var(--accent)">完整校验值与安装步骤 →</a></p>
       </div>
       <div class="ios-actions">
@@ -305,7 +357,7 @@
 </section>
 
 <!-- ===== 安装 ===== -->
-<section id="install">
+<section id="install" class="sec-alt">
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">Install</div>
@@ -338,9 +390,9 @@
         <div class="tip">凭据只存本机，不上传。</div>
       </div>
     </div>
-    <p style="margin:18px 0 0;font-size:13px;color:var(--muted)">
-      各品牌手机「未知来源」怎么开？<a href="install.html" style="color:var(--accent)">查看完整安装教程 →</a>
-      · 用 iPhone？<a href="ios.html#install-ios" style="color:var(--accent)">查看 iOS 版签名安装步骤 →</a>
+    <p style="margin:20px 0 0;font-size:13px;color:var(--muted)">
+      各品牌手机「未知来源」怎么开？<a href="install.html" style="color:var(--accent);font-weight:500">查看完整安装教程 →</a>
+      · 用 iPhone？<a href="ios.html#install-ios" style="color:var(--accent);font-weight:500">查看 iOS 版签名安装步骤 →</a>
     </p>
   </div>
 </section>
@@ -364,16 +416,16 @@
       </div>
     </details>
 
-        <!-- H1：测试通道下载卡（由 update-beta.json 驱动；有高于正式版的测试版时显示） -->
-    <div id="betaDownloadCard" style="display:none;margin-bottom:16px;padding:16px 18px;border:1px solid rgba(128,140,160,.28);border-radius:16px">
-      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center">
-        <div style="min-width:0;flex:1">
-          <b id="betaCardTitle">测试版</b>
-          <p id="betaCardMeta" style="margin:6px 0 0;font-size:13px;color:var(--muted)">测试通道最新构建，可能包含实验功能</p>
+    <!-- H1：测试通道下载卡（由 update-beta.json 驱动；有高于正式版的测试版时显示） -->
+    <div id="betaDownloadCard" class="beta-card" style="display:none">
+      <div class="beta-card-top">
+        <div class="beta-card-info">
+          <div class="beta-card-title" id="betaCardTitle">测试版</div>
+          <p class="beta-card-meta" id="betaCardMeta">测试通道最新构建，可能包含实验功能</p>
         </div>
-        <a class="btn btn-primary" id="betaCardDl" href="#versions" rel="nofollow noopener">下载测试版 APK</a>
+        <a class="btn btn-primary btn-sm" id="betaCardDl" href="#versions" rel="nofollow noopener">下载测试版 APK</a>
       </div>
-      <p style="margin:10px 0 0;font-size:12px;color:var(--muted);word-break:break-all">SHA-256 <code id="betaCardSha">--</code> <button type="button" class="copy" id="betaCardShaCopy" data-copy="">复制</button></p>
+      <p class="beta-card-sha">SHA-256 <code id="betaCardSha">--</code> <button type="button" class="copy" id="betaCardShaCopy" data-copy="">复制</button></p>
     </div>
 
     <p class="scroll-hint">安卓版本表格可左右滑动查看完整内容 →</p>
@@ -461,7 +513,7 @@
 </section>
 
 <!-- ===== FAQ ===== -->
-<section id="faq">
+<section id="faq" class="sec-alt">
   <div class="wrap">
     <div class="sec-head">
       <div class="kicker">FAQ</div>
@@ -566,22 +618,9 @@
   <a class="btn btn-primary" id="dockDl" href="https://gitee.com/daiyuxiang520/geren-update/releases/download/v406/wuling-assistant-v406.apk" rel="nofollow">下载 APK</a>
 </div>
 
+<script src="site.js" defer></script>
 <script>
 (function(){
-  // 深浅色：默认跟随系统，手动切换后记住
-  var root=document.documentElement, btn=document.getElementById('themeBtn');
-  try{ var saved=localStorage.getItem('wc-theme'); if(saved) root.setAttribute('data-theme',saved); }catch(e){}
-  function syncThemeBtn(){ if(btn){ var d=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')||root.getAttribute('data-theme')==='auto')&&matchMedia('(prefers-color-scheme: dark)').matches; btn.setAttribute('aria-pressed', d?'true':'false'); } }
-  syncThemeBtn();
-  btn && btn.addEventListener('click',function(){
-    var dark=root.getAttribute('data-theme')==='dark' ||
-      (!root.getAttribute('data-theme')||root.getAttribute('data-theme')==='auto') && matchMedia('(prefers-color-scheme: dark)').matches;
-    var next=dark?'light':'dark';
-    root.setAttribute('data-theme',next);
-    try{ localStorage.setItem('wc-theme',next); }catch(e){}
-    syncThemeBtn();
-  });
-
   // M6：iPhone 访问时吸底条优先展示 iOS 下载
   var isAppleMobile=/iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
   window.__preferIosDock = isAppleMobile;
@@ -594,69 +633,6 @@
       if(d.ipaUrl&&dDl){ try{var u=new URL(d.ipaUrl); if(u.protocol==='https:') dDl.href=u.href;}catch(e){} }
       if(d.version){ var ds=document.getElementById('dockSub'); if(ds) ds.textContent='v'+d.version+' · 需自签安装'; }
     }).catch(function(){ if(dDl) dDl.href='ios.html'; });
-  }
-
-  // 手机端导航菜单：点击汉堡展开/收起，点链接后自动收起
-  var menuBtn = document.getElementById('menuBtn'), navLinks = document.getElementById('navLinks');
-  if (menuBtn && navLinks) {
-    var closeMenu = function(){
-      navLinks.classList.remove('open');
-      menuBtn.setAttribute('aria-expanded','false');
-      menuBtn.setAttribute('aria-label','打开导航菜单');
-    };
-    menuBtn.addEventListener('click', function(){
-      var open = navLinks.classList.toggle('open');
-      menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      menuBtn.setAttribute('aria-label', open ? '关闭导航菜单' : '打开导航菜单');
-    });
-    navLinks.addEventListener('click', function(e){
-      if (e.target && e.target.tagName === 'A') closeMenu();
-    });
-    document.addEventListener('click', function(e){
-      if (!navLinks.classList.contains('open')) return;
-      if (navLinks.contains(e.target) || menuBtn.contains(e.target)) return;
-      closeMenu();
-    });
-    document.addEventListener('keydown', function(e){
-      if (e.key === 'Escape') closeMenu();
-    });
-    /* 视口拉宽到桌面尺寸时收起，避免残留的展开态 */
-    window.addEventListener('resize', function(){
-      if (window.innerWidth > 760) closeMenu();
-    });
-  }
-
-  // 复制校验值
-  function toast(text){
-    var t=document.createElement('div');
-    t.textContent=text;
-    t.style.cssText='position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:80;background:rgba(0,0,0,.82);color:#fff;font-size:12px;padding:7px 14px;border-radius:999px;pointer-events:none;transition:opacity .25s';
-    document.body.appendChild(t);
-    setTimeout(function(){ t.style.opacity='0'; },1200);
-    setTimeout(function(){ t.remove(); },1600);
-  }
-  document.querySelectorAll('.copy').forEach(function(b){
-    b.addEventListener('click',function(){
-      var v=b.getAttribute('data-copy')||'';
-      var done=function(){ b.textContent='已复制'; setTimeout(function(){ b.textContent='复制'; },1400); };
-      if(navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(v).then(done).catch(function(){ fallback(v); done(); });
-      }else{ fallback(v); done(); }
-      function fallback(text){
-        var ta=document.createElement('textarea'); ta.value=text; ta.style.position='fixed'; ta.style.opacity='0';
-        document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); }catch(e){} ta.remove(); toast('已复制');
-      }
-    });
-  });
-
-  // 手机端吸底条：划过首屏后出现
-  var dock=document.getElementById('dock');
-  if(dock){
-    var onScroll=function(){
-      var y=window.scrollY||document.documentElement.scrollTop;
-      dock.classList.toggle('show', y>520);
-    };
-    window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
   }
 })();
 </script>
@@ -693,6 +669,7 @@ var tableRenderHook = null;
       if (!Number.isSafeInteger(vc) || vc <= 0) return;
       var ver = 'v' + vc + ' · ' + vn;
       setText('hashVerVal', ver);
+      setText('rcAndroidVer', ver);
       setCopy('hashVerCopy', 'v' + vc + ' / ' + vn);
       if (d.date) {
         setText('hashVerSub', '正式版 · ' + d.date + ' 发布');
@@ -704,6 +681,7 @@ var tableRenderHook = null;
         setCopy('hashSizeCopy', String(d.sizeBytes));
         if (!window.__preferIosDock) setText('dockSub', mib(d.sizeBytes) + ' MiB · 已公布 SHA-256');
         setText('heroDlSub', mib(d.sizeBytes) + ' MiB · Gitee 直链，国内最快');
+        setText('rcAndroidSub', mib(d.sizeBytes) + ' MiB · 固定证书签名');
       }
       if (d.md5) { setText('hashMd5Val', d.md5); setCopy('hashMd5Copy', d.md5); }
       if (d.sha256) {
@@ -720,7 +698,7 @@ var tableRenderHook = null;
       }
       var safeApk = safeDownloadUrl(d.apkUrl);
       if (safeApk) {
-        ['heroDl','dockDl'].forEach(function(id){ if (id==='dockDl' && window.__preferIosDock) return; var a=$(id); if(a) a.href=safeApk; });
+        ['heroDl','dockDl','rcAndroidDl'].forEach(function(id){ if (id==='dockDl' && window.__preferIosDock) return; var a=$(id); if(a) a.href=safeApk; });
         /* 备用直链跟着版本走：备用源上的文件名与主源一致（正式包名），
            版本号变了要一起换，否则会指向旧包。 */
         var alt = $('altDl');
@@ -831,16 +809,11 @@ var tableRenderHook = null;
     });
     var pUrl = safeDownloadUrl(pick.apkUrl);
     if (pUrl) {
-      var pa = document.createElement('a'); pa.className = 'btn btn-primary'; pa.href = pUrl;
-      pa.rel = 'nofollow noopener'; pa.style.marginTop = '10px';
+      var pa = document.createElement('a'); pa.className = 'btn btn-primary btn-sm'; pa.href = pUrl;
+      pa.rel = 'nofollow noopener'; pa.style.marginTop = '12px';
       pa.textContent = '下载 ' + (isBeta ? '测试版 ' : '') + 'v' + pvc;
       box.appendChild(pa);
     }
-  }
-  function esc(s){
-    return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
-      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
-    });
   }
 
   /* ---------- 版本表（三级数据源） ----------
@@ -974,7 +947,7 @@ var tableRenderHook = null;
 })();
 </script>
 <script>
-/* iOS 版清单动态刷新：版本 / 大小 / 日期 / MD5 / 下载链接统一取 ios-update.json */
+/* iOS 版清单动态刷新：版本 / 大小 / 日期 / MD5 / SHA-256 / 下载链接统一取 ios-update.json */
 (function(){
   function $(id){ return document.getElementById(id); }
   function fmt(n){ return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
@@ -987,15 +960,18 @@ var tableRenderHook = null;
         if (el.tagName === 'SPAN' && el.classList.contains('ios-fact')) el.textContent = 'v' + d.version + ' · build ' + d.build;
         else el.textContent = ver;
       });
+      if ($('rcIosVer')) $('rcIosVer').textContent = 'v' + d.version + (d.build ? ' · b' + d.build : '');
       if (d.date) {
         if ($('iosFactDate')) $('iosFactDate').textContent = '更新于 ' + d.date;
         if ($('iosVerDate')) $('iosVerDate').textContent = d.date;
       }
       if (d.size) {
         var sz = fmt(d.size) + ' 字节';
+        var mib = (Number(d.size)/1048576).toFixed(2);
         if ($('iosFactSize')) $('iosFactSize').textContent = sz;
         if ($('iosVerSize')) $('iosVerSize').textContent = sz;
-        if ($('heroIosSub')) $('heroIosSub').textContent = '未签名 IPA · 约 ' + (Number(d.size)/1048576).toFixed(2) + ' MiB · 需自签安装';
+        if ($('heroIosSub')) $('heroIosSub').textContent = '未签名 IPA · 约 ' + mib + ' MiB · 需自签安装';
+        if ($('rcIosSub')) $('rcIosSub').textContent = mib + ' MiB · 未签名 IPA 需自签';
       }
       if (d.md5) {
         if ($('iosFactMd5')) $('iosFactMd5').textContent = d.md5;
@@ -1003,6 +979,7 @@ var tableRenderHook = null;
       }
       if (d.sha256) {
         if ($('iosFactSha')) $('iosFactSha').textContent = d.sha256;
+        if ($('iosFactShaCopy')) $('iosFactShaCopy').setAttribute('data-copy', d.sha256);
         if ($('iosVerSha')) $('iosVerSha').textContent = d.sha256;
       }
       document.querySelectorAll('[data-ios-btn-title]').forEach(function(el){ el.textContent = '下载 iOS 版 · v' + d.version; });

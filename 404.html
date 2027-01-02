@@ -2,22 +2,62 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
 <title>页面不存在（404）· 五菱车控</title>
 <style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#05070d;color:#eef4ff;font-family:system-ui,-apple-system,"PingFang SC","Noto Sans CJK SC",sans-serif}
-.card{max-width:440px;margin:24px;padding:32px;border-radius:20px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);text-align:center}
-h1{margin:0 0 12px;font-size:44px;color:#22d3ee}p{color:#aabbd4;line-height:1.7;font-size:14px}
-a.btn{display:inline-block;margin-top:14px;padding:11px 22px;border-radius:12px;background:#22d3ee;color:#04141c;text-decoration:none;font-weight:700;font-size:14px}
+:root{
+  --bg:#070a0f; --surface:#111722; --line:rgba(226,232,240,.14);
+  --ink:#f1f5f9; --ink-2:#94a3b8; --accent:#38bdf8; --accent-solid:#0ea5e9; --accent-ink:#04131e;
+  --shadow:0 24px 56px -14px rgba(0,0,0,.65), inset 0 1px 0 rgba(255,255,255,.06);
+}
+@media (prefers-color-scheme: light){
+  :root{
+    --bg:#f8fafc; --surface:#ffffff; --line:rgba(15,23,42,.12);
+    --ink:#0f172a; --ink-2:#475569; --accent:#0284c7; --accent-solid:#0284c7; --accent-ink:#ffffff;
+    --shadow:0 12px 32px -6px rgba(15,23,42,.08), 0 24px 48px -12px rgba(15,23,42,.1);
+  }
+}
+*{box-sizing:border-box}
+body{
+  margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center;
+  background:var(--bg); color:var(--ink); padding:24px;
+  font-family:"SF Pro Text",-apple-system,BlinkMacSystemFont,"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+.card{
+  width:100%; max-width:440px; padding:36px 32px; border-radius:22px;
+  border:1px solid var(--line); background:var(--surface); box-shadow:var(--shadow);
+  text-align:center;
+}
+.code{
+  font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font-size:12px; font-weight:700; letter-spacing:.14em; color:var(--accent);
+}
+h1{margin:10px 0 10px; font-size:28px; font-weight:800; letter-spacing:-.02em}
+p{margin:0; color:var(--ink-2); line-height:1.72; font-size:14.5px; text-wrap:balance}
+.actions{margin-top:24px; display:flex; gap:10px; justify-content:center; flex-wrap:wrap}
+a.btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  min-height:44px; padding:0 20px; border-radius:12px; text-decoration:none;
+  font-weight:650; font-size:14px;
+}
+a.primary{background:var(--accent-solid); color:var(--accent-ink)}
+a.ghost{border:1px solid var(--line); color:var(--ink)}
 </style>
 </head>
 <body>
-  <div class="card">
-    <h1>404</h1>
-    <p>这个页面不存在，或链接已经变动。<br>你可以回到官网首页下载最新版本。</p>
-    <a class="btn" href="/">返回官网首页</a>
-  </div>
+  <main class="card">
+    <div class="code">ERROR 404</div>
+    <h1>页面不存在</h1>
+    <p>这个页面可能已经移动或链接有误。<br>回到官网首页即可查看最新版本与校验值。</p>
+    <div class="actions">
+      <a class="btn primary" href="/">返回官网首页</a>
+      <a class="btn ghost" href="ios.html">iOS 自用版</a>
+    </div>
+  </main>
 </body>
 </html>

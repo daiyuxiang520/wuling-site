@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="auto">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
@@ -9,120 +9,83 @@
 <link rel="canonical" href="https://wulingchekong.ccwu.cc/skin-api.html">
 <meta property="og:title" content="五菱车控 · 皮肤格式说明">
 <meta property="og:description" content="外观与布局皮肤格式说明文档">
-<meta name="theme-color" content="#05070d">
+<meta name="theme-color" content="#070a0f" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
 <title>外观与布局 · 皮肤格式说明（五菱车控）</title>
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+<link rel="stylesheet" href="site-v5.css">
 <style>
-  :root{
-    --bg:#05070d; --bg-2:#0a0f1a;
-    --surface:rgba(255,255,255,.035); --surface-2:rgba(255,255,255,.06);
-    --line:rgba(255,255,255,.09); --line-strong:rgba(255,255,255,.16);
-    --ink:#eef4ff; --ink-2:#aabbd4; --muted:#7b8ba6;
-    --accent:#22d3ee; --accent-2:#38bdf8; --accent-ink:#04141c;
-    --ok:#34d399; --warn:#fbbf24;
-    --radius:18px; --radius-sm:12px;
-  }
-  @media (prefers-color-scheme: light){
-    :root{
-      --bg:#f7f9fc; --bg-2:#eef3f9;
-      --surface:rgba(255,255,255,.9); --surface-2:#ffffff;
-      --line:#e2e9f1; --line-strong:#cdd9e6;
-      --ink:#0d1826; --ink-2:#3c4f66; --muted:#6b7f96;
-      --accent:#0891b2; --accent-2:#0284c7; --accent-ink:#ffffff;
-      --ok:#059669; --warn:#b45309;
-    }
-  }
-  *{box-sizing:border-box}
-  html{-webkit-text-size-adjust:100%}
-  body{
-    margin:0; background:var(--bg); color:var(--ink);
-    font:15px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
-    -webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:820px;margin:0 auto;padding:28px 20px 72px}
-  header{padding:12px 0 24px;border-bottom:1px solid var(--line);margin-bottom:28px}
-  .kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
-  h1{font-size:clamp(22px,5vw,30px);line-height:1.3;margin:10px 0 8px;letter-spacing:-.02em}
-  .lede{color:var(--ink-2);margin:0}
+  .skin-wrap{max-width:840px;margin:0 auto;padding:36px 24px 80px}
+  .skin-head{padding:0 0 24px;border-bottom:1px solid var(--line);margin-bottom:32px}
+  .skin-head h1{font-size:clamp(26px,4.5vw,34px);margin:10px 0 10px}
   .note{
-    margin:20px 0 0;padding:12px 14px;border-radius:var(--radius-sm);
+    margin:18px 0 0;padding:14px 16px;border-radius:var(--radius-sm);
     border:1px solid var(--line);background:var(--surface);
-    font-size:13px;color:var(--muted);
+    font-size:13px;color:var(--ink-2);box-shadow:var(--shadow-sm);
   }
-  h2{font-size:19px;margin:40px 0 12px;letter-spacing:-.01em}
-  h2 .num{color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px}
-  h3{font-size:15px;margin:24px 0 8px;color:var(--ink-2)}
-  p{margin:10px 0;color:var(--ink-2)}
-  a{color:var(--accent-2)}
-  code{
+  .skin-wrap h2{font-size:20px;margin:40px 0 12px;letter-spacing:-.015em;font-weight:750}
+  .skin-wrap h2 .num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--accent);font-variant-numeric:tabular-nums;margin-right:8px}
+  .skin-wrap h3{font-size:15.5px;margin:24px 0 8px;color:var(--ink);font-weight:700}
+  .skin-wrap p{margin:10px 0;color:var(--ink-2)}
+  .skin-wrap a{color:var(--accent)}
+  .skin-wrap code{
     font:13px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-    background:var(--surface-2);border:1px solid var(--line);
+    background:var(--code-bg);border:1px solid var(--line);
     padding:1px 6px;border-radius:6px;color:var(--ink);
   }
   pre{
-    margin:12px 0;padding:16px;overflow:auto;
-    background:var(--bg-2);border:1px solid var(--line);border-radius:var(--radius-sm);
-    font:13px/1.65 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    margin:12px 0;padding:18px;overflow:auto;
+    background:var(--code-bg);border:1px solid var(--line-strong);border-radius:var(--radius-sm);
+    font:13px/1.68 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
     color:var(--ink-2);
   }
   pre strong{color:var(--ink)}
-  .table-wrap{overflow-x:auto;margin:12px 0;border:1px solid var(--line);border-radius:var(--radius-sm);position:relative}
-  table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:440px}
-  /* 窄屏时表格可横滑：右侧一层渐隐，暗示「还有内容」 */
-  @media (max-width:560px){
-    .table-wrap::after{
-      content:"";position:absolute;top:0;right:0;bottom:0;width:22px;
-      background:linear-gradient(90deg,transparent,var(--bg));
-      pointer-events:none;
-    }
-  }
-  th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
-  th{background:var(--surface-2);color:var(--ink);font-weight:600;white-space:nowrap}
-  tr:last-child td{border-bottom:none}
-  td code{background:transparent;border:none;padding:0;color:var(--accent)}
+  .skin-wrap .table-wrap{margin:14px 0}
+  .skin-wrap table{min-width:440px}
+  .skin-wrap td code{background:transparent;border:none;padding:0;color:var(--accent)}
   .req{color:var(--warn);font-weight:600;white-space:nowrap}
-  ol,ul{margin:10px 0;padding-left:22px;color:var(--ink-2)}
-  li{margin:6px 0}
-  .card{
-    border:1px solid var(--line);border-radius:var(--radius);
-    background:var(--surface);padding:16px 18px;margin:14px 0;
+  .skin-wrap ol,.skin-wrap ul{margin:10px 0;padding-left:22px;color:var(--ink-2)}
+  .skin-wrap li{margin:6px 0}
+  .skin-wrap .card{
+    border:1px solid var(--line-strong);border-radius:16px;
+    background:var(--surface);padding:18px 20px;margin:16px 0;box-shadow:var(--shadow-sm);
   }
-  .card h3{margin-top:0}
-  .prompt-head{
-    display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:24px 0 0;
-  }
+  .skin-wrap .card h3{margin-top:0}
+  .prompt-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:26px 0 0}
   .prompt-head h3{margin:0;flex:1 1 auto}
-  button.copy{
-    appearance:none;cursor:pointer;
-    border:1px solid var(--line-strong);border-radius:999px;
-    background:var(--surface-2);color:var(--ink);
-    font:600 12.5px/1 inherit;padding:8px 14px;
+  .prompt-head .copy{padding:6px 14px;border-radius:999px;font-size:12.5px}
+  .skin-tag{
+    display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;
+    color:var(--accent-ink);background:var(--accent-solid);
+    border-radius:999px;padding:2px 9px;vertical-align:2px;margin-left:8px;
   }
-  button.copy:hover{border-color:var(--accent);color:var(--accent)}
-  button.copy.done{border-color:var(--ok);color:var(--ok)}
-  .tag{
-    display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.06em;
-    color:var(--accent-ink);background:var(--accent);
-    border-radius:999px;padding:2px 8px;vertical-align:2px;margin-left:8px;
-  }
-  .ok{color:var(--ok)} .warn{color:var(--warn)}
-  footer{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
-  footer a{color:var(--muted)}
-
-  html[data-theme="light"]{
-      --bg:#f7f9fc; --bg-2:#eef3f9;
-      --surface:rgba(255,255,255,.9); --surface-2:#ffffff;
-      --line:#e2e9f1; --line-strong:#cdd9e6;
-      --ink:#0d1826; --ink-2:#3c4f66; --muted:#6b7f96;
-      --accent:#0891b2; --accent-2:#0284c7; --accent-ink:#ffffff;
-      --ok:#059669; --warn:#b45309;
-    }
+  .skin-foot{margin-top:56px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
 </style>
 </head>
-<body><div style="max-width:1080px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px"><div style="display:flex;gap:16px"><a href="/" style="font-weight:600">← 返回首页</a><a href="faq.html">常见问题</a><a href="privacy.html">隐私说明</a></div><button id="themeBtn" type="button" style="padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink-2);cursor:pointer">切换深浅色</button></div>
-<div class="wrap">
+<body>
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="/">
+      <img class="logo" src="icon-mark.png" width="28" height="28" alt="五菱车控 APP 图标" decoding="async">
+      <span>五菱车控</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="/">← 返回首页</a>
+      <a href="faq.html">常见问题</a>
+      <a href="privacy.html">隐私说明</a>
+    </nav>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="切换深浅色" title="切换深浅色">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+    </button>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+<div class="skin-wrap">
 
-<header>
+<div class="skin-head">
   <div class="kicker">五菱车控 · 外观与布局</div>
   <h1>皮肤格式说明</h1>
   <p class="lede">一份皮肤就是一个 <code>.json</code> 文件，只描述颜色、圆角与玻璃厚薄 —— 不改布局、不改功能、不执行任何代码。</p>
@@ -130,7 +93,7 @@
     本页为「外观与布局」的扩展格式说明文档，可从页面顶部「返回首页」回到下载页。<br>
     内容随版本更新，以 App 内的「保存模板」为准；窄屏上表格可左右滑动。
   </div>
-</header>
+</div>
 
 <h2><span class="num">01</span>三步做出一套皮肤</h2>
 <ol>
@@ -289,7 +252,7 @@
 <p>把下面整段复制给任意对话式 AI（ChatGPT / Claude / 豆包 / 通义都行），把「风格」那一行换成你想要的描述即可。它应该只回一段 JSON。</p>
 
 <div class="prompt-head">
-  <h3>单态版<span class="tag">一套颜色</span></h3>
+  <h3>单态版<span class="skin-tag">一套颜色</span></h3>
   <button class="copy" data-target="p1">复制</button>
 </div>
 <pre id="p1">你是 UI 配色设计师。请为「五菱车控」这款 Android App 设计一套皮肤，输出一份 JSON。
@@ -337,7 +300,7 @@
 输出前在心里核对一遍第 1~3 条的对比度数值，不满足就调整颜色，直到满足。只输出最终 JSON。</pre>
 
 <div class="prompt-head">
-  <h3>双态版<span class="tag">深浅各一套</span></h3>
+  <h3>双态版<span class="skin-tag">深浅各一套</span></h3>
   <button class="copy" data-target="p2">复制</button>
 </div>
 <pre id="p2">你是 UI 配色设计师。请为「五菱车控」这款 Android App 设计一套同时提供深色与浅色的皮肤，输出一份 JSON。
@@ -406,54 +369,11 @@
 </table>
 </div>
 
-<footer>
+<div class="skin-foot">
   <p>五菱车控 · 外观与布局 · 扩展技术说明文档（已设 noindex，不参与搜索引擎收录）</p>
-</footer>
+</div>
 
 </div>
-<script>
-(function(){
-  function fallbackCopy(text){
-    var ta=document.createElement('textarea');
-    ta.value=text; ta.setAttribute('readonly','');
-    ta.style.position='fixed'; ta.style.top='-1000px'; ta.style.opacity='0';
-    document.body.appendChild(ta);
-    ta.select();
-    try{ document.execCommand('copy'); }catch(e){}
-    document.body.removeChild(ta);
-  }
-  document.querySelectorAll('button.copy').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var pre=document.getElementById(btn.dataset.target);
-      if(!pre) return;
-      var text=pre.textContent;
-      var done=function(){
-        var old=btn.textContent;
-        btn.textContent='已复制'; btn.classList.add('done');
-        setTimeout(function(){ btn.textContent=old; btn.classList.remove('done'); },1800);
-      };
-      if(navigator.clipboard && navigator.clipboard.writeText){
-        navigator.clipboard.writeText(text).then(done).catch(function(){
-          fallbackCopy(text); done();
-        });
-      }else{
-        fallbackCopy(text); done();
-      }
-    });
-  });
-})();
-</script>
-<script>
-(function(){
-  var root=document.documentElement, btn=document.getElementById('themeBtn');
-  try{ var s=localStorage.getItem('wc-theme'); if(s==='light'||s==='dark') root.setAttribute('data-theme',s); }catch(e){}
-  if(btn) btn.addEventListener('click', function(){
-    var dark = root.getAttribute('data-theme')==='dark' || (!root.getAttribute('data-theme') && !matchMedia('(prefers-color-scheme: light)').matches);
-    var next = dark ? 'light' : 'dark';
-    root.setAttribute('data-theme', next);
-    try{ localStorage.setItem('wc-theme', next); }catch(e){}
-  });
-})();
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>
